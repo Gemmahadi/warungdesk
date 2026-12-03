@@ -1,0 +1,290 @@
+[
+  {
+    "id": "KB-001",
+    "title": "Cara membaca tagihan langganan KasirKu",
+    "body": "Tagihan langganan terdiri dari biaya paket bulanan dan biaya tambahan layanan. Buka menu Langganan > Tagihan untuk melihat rincian tiap item. Biaya paket lama tidak berubah selama paket tidak diganti.",
+    "category": "tagihan"
+  },
+  {
+    "id": "KB-002",
+    "title": "Tagihan double: pembayaran sudah masuk tapi masih ditagih",
+    "body": "Jika pembayaran sudah berhasil namun tagihan masih muncul, kirimkan bukti transfer dan nomor invoice ke tim kami. Sistem memerlukan waktu hingga 1x24 jam untuk mencocokkan pembayaran manual. Jangan membayar dua kali.",
+    "category": "tagihan"
+  },
+  {
+    "id": "KB-003",
+    "title": "Pembayaran transfer belum masuk ke akun",
+    "body": "Pastikan transfer ke rekening resmi KasirKu dan simpan bukti transfer. Pembayaran di bawah pukul 16.00 WIB diproses di hari yang sama. Setelah itu status akun aktif maksimal 1x24 jam.",
+    "category": "tagihan"
+  },
+  {
+    "id": "KB-004",
+    "title": "Langganan diperpanjang otomatis",
+    "body": "Perpanjangan otomatis aktif jika kartu atau saldo tersedia. Matikan perpanjangan otomatis di menu Langganan > Pengaturan sebelum tanggal jatuh tempo agar tidak diperpanjang.",
+    "category": "tagihan"
+  },
+  {
+    "id": "KB-005",
+    "title": "Biaya tambahan yang tidak dikenali di invoice",
+    "body": "Biaya tambahan biasanya berasal dari layanan SMS notifikasi atau transaksi di atas kuota paket. Cek rincian di menu Tagihan > Detail, lalu bandingkan dengan pemakaian bulan berjalan.",
+    "category": "tagihan"
+  },
+  {
+    "id": "KB-006",
+    "title": "Cara meminta rincian tagihan bulanan",
+    "body": "Rincian tagihan dapat diunduh di menu Langganan > Tagihan > Unduh PDF. File berisi paket, tanggal, dan semua biaya tambahan beserta keterangannya.",
+    "category": "tagihan"
+  },
+  {
+    "id": "KB-007",
+    "title": "Akun terkunci setelah pembayaran berhasil",
+    "body": "Jika akun masih terkunci setelah pembayaran berhasil, keluar lalu masuk kembali. Jika masih terkunci setelah 1 jam, hubungi tim kami dengan nomor invoice agar status diperbarui manual.",
+    "category": "tagihan"
+  },
+  {
+    "id": "KB-008",
+    "title": "Promo langganan tidak diterapkan di invoice",
+    "body": "Promo hanya berlaku untuk periode dan paket yang tercantum di syarat promo. Pastikan paket yang dipilih sesuai dengan promo, lalu hubungi kami dengan kode promo yang digunakan.",
+    "category": "tagihan"
+  },
+  {
+    "id": "KB-009",
+    "title": "Printer struk tidak keluar",
+    "body": "Periksa kabel dan kertas printer, lalu matikan dan nyalakan printer. Di aplikasi, buka Pengaturan > Printer dan tekan Tes Cetak. Jika masih gagal, coba cetak ulang dari menu Riwayat Transaksi.",
+    "category": "bug_kasir"
+  },
+  {
+    "id": "KB-010",
+    "title": "Saldo kasir tidak cocok setelah tutup toko",
+    "body": "Selisih saldo biasanya berasal dari transaksi tunai yang tidak tercatat atau kembalian yang salah hitung. Bandingkan laporan tutup shift dengan uang tunai di laci, lalu catat selisih di menu Kas > Penyesuaian.",
+    "category": "bug_kasir"
+  },
+  {
+    "id": "KB-011",
+    "title": "Aplikasi kasir keluar sendiri saat transaksi",
+    "body": "Pastikan aplikasi diperbarui ke versi terbaru dan ruang penyimpanan HP masih cukup. Hapus cache aplikasi, lalu masuk kembali. Transaksi yang hilang dapat dicek di menu Riwayat.",
+    "category": "bug_kasir"
+  },
+  {
+    "id": "KB-012",
+    "title": "Barcode tidak bisa di-scan",
+    "body": "Bersihkan lensa kamera atau scanner, pastikan pencahayaan cukup, dan periksa apakah kode barcode rusak atau terlipat. Jika masih gagal, ketik kode barang secara manual.",
+    "category": "bug_kasir"
+  },
+  {
+    "id": "KB-013",
+    "title": "Kasir error saat menghitung kembalian",
+    "body": "Pastikan nominal bayar yang dimasukkan benar. Jika kembalian yang tampil salah, perbarui aplikasi dan periksa pengaturan mata uang di menu Pengaturan > Toko.",
+    "category": "bug_kasir"
+  },
+  {
+    "id": "KB-014",
+    "title": "Layar kasir nge-freeze saat buka tutup shift",
+    "body": "Tutup aplikasi sepenuhnya lalu buka kembali. Jangan mematikan HP saat proses tutup shift berjalan. Jika shift tetap macet, hubungi tim kami agar shift ditutup dari server.",
+    "category": "bug_kasir"
+  },
+  {
+    "id": "KB-015",
+    "title": "Struk yang tercetak terpotong",
+    "body": "Periksa ukuran kertas di pengaturan printer dan pastikan rol kertas terpasang rapat. Atur ukuran struk ke 58mm atau 80mm sesuai printer di menu Pengaturan > Printer.",
+    "category": "bug_kasir"
+  },
+  {
+    "id": "KB-016",
+    "title": "Harga di kasir beda dengan harga di rak",
+    "body": "Harga di kasir mengikuti data master barang. Perbarui harga barang di menu Barang > Edit Harga, lalu sinkronkan. Harga di rak perlu diganti manual agar sama.",
+    "category": "bug_kasir"
+  },
+  {
+    "id": "KB-017",
+    "title": "Stok di aplikasi tidak sesuai dengan gudang",
+    "body": "Lakukan stok opname di menu Stok > Opname: hitung barang fisik, lalu masukkan jumlah sebenarnya. Selisih akan tercatat sebagai penyesuaian dan laporan bisa diunduh.",
+    "category": "stok"
+  },
+  {
+    "id": "KB-018",
+    "title": "Stok tidak berkurang setelah penjualan",
+    "body": "Pastikan setiap penjualan diproses lewat kasir, bukan dicatat manual di luar aplikasi. Penjualan tunai yang tidak masuk kasir tidak mengurangi stok otomatis.",
+    "category": "stok"
+  },
+  {
+    "id": "KB-019",
+    "title": "Cara menambah stok barang masuk",
+    "body": "Buka menu Stok > Barang Masuk, pilih barang, masukkan jumlah dan harga beli, lalu simpan. Stok akan bertambah dan tercatat di laporan pembelian.",
+    "category": "stok"
+  },
+  {
+    "id": "KB-020",
+    "title": "Stok tercatat minus",
+    "body": "Stok minus terjadi bila barang terjual sebelum barang masuk dicatat. Catat dulu barang masuk, lalu lakukan penyesuaian stok di menu Stok > Penyesuaian.",
+    "category": "stok"
+  },
+  {
+    "id": "KB-021",
+    "title": "Pengingat stok menipis tidak muncul",
+    "body": "Atur batas minimum stok di menu Barang > Edit > Stok Minimum. Notifikasi muncul saat stok mencapai atau di bawah batas tersebut. Pastikan notifikasi aplikasi diaktifkan di HP.",
+    "category": "stok"
+  },
+  {
+    "id": "KB-022",
+    "title": "Salah input jumlah stok, cara memperbaiki",
+    "body": "Perbaiki lewat menu Stok > Penyesuaian dengan alasan koreksi input. Jangan mengedit transaksi lama karena akan mengubah laporan penjualan.",
+    "category": "stok"
+  },
+  {
+    "id": "KB-023",
+    "title": "Barang masuk tidak muncul di daftar stok",
+    "body": "Periksa apakah barang masuk sudah disimpan dan barangnya sudah terdaftar di master barang. Jika barang baru, daftarkan dulu di menu Barang > Tambah Barang.",
+    "category": "stok"
+  },
+  {
+    "id": "KB-024",
+    "title": "Laporan stok tidak sesuai hitungan manual",
+    "body": "Bandingkan laporan stok dengan hasil opname terakhir. Perbedaan biasanya dari penjualan yang belum tersinkron saat offline. Sinkronkan data saat internet kembali, lalu unduh laporan ulang.",
+    "category": "stok"
+  },
+  {
+    "id": "KB-025",
+    "title": "Cara melacak pesanan",
+    "body": "Lacak pesanan di menu Pesanan > Detail dengan nomor resi. Jika resi tidak bisa dilacak, tunggu hingga kurir memindai paket pertama kali, biasanya dalam 1x24 jam.",
+    "category": "pengiriman"
+  },
+  {
+    "id": "KB-026",
+    "title": "Kurir belum mengambil pesanan",
+    "body": "Pastikan pesanan sudah dikonfirmasi dan alamat penjemputan benar. Jika kurir belum datang setelah 1 hari kerja, batalkan penjemputan dan jadwalkan ulang di menu Pesanan.",
+    "category": "pengiriman"
+  },
+  {
+    "id": "KB-027",
+    "title": "Status terkirim tapi barang belum diterima",
+    "body": "Periksa dulu ke tetangga atau satpam, lalu hubungi kurir dengan nomor resi. Jika tetap tidak ditemukan, laporkan ke tim kami agar dibuat laporan kehilangan.",
+    "category": "pengiriman"
+  },
+  {
+    "id": "KB-028",
+    "title": "Pesanan salah alamat",
+    "body": "Jika paket belum dikirim, ubah alamat di menu Pesanan > Detail. Jika sudah dikirim, hubungi kurir secepatnya; perubahan alamat setelah pengiriman tidak selalu bisa dilakukan.",
+    "category": "pengiriman"
+  },
+  {
+    "id": "KB-029",
+    "title": "Barang pesanan datang rusak",
+    "body": "Foto barang dan kemasannya, lalu ajukan komplain di menu Pesanan > Komplain dalam 2x24 jam sejak diterima. Sertakan nomor pesanan agar proses penggantian lebih cepat.",
+    "category": "pengiriman"
+  },
+  {
+    "id": "KB-030",
+    "title": "Pengiriman terlambat dan pelanggan minta refund",
+    "body": "Cek status kurir terlebih dahulu. Jika keterlambatan dari kurir, pelanggan dapat menunggu atau mengajukan pembatalan. Refund diproses setelah paket dikembalikan atau dinyatakan hilang.",
+    "category": "pengiriman"
+  },
+  {
+    "id": "KB-031",
+    "title": "Cara membatalkan pesanan karena pengiriman lama",
+    "body": "Pesanan bisa dibatalkan di menu Pesanan > Batalkan selama belum dikirim. Jika sudah dikirim, tunggu paket sampai lalu ajukan retur.",
+    "category": "pengiriman"
+  },
+  {
+    "id": "KB-032",
+    "title": "Pesanan sudah dibayar tapi belum diproses",
+    "body": "Pembayaran terkonfirmasi otomatis dalam beberapa menit. Jika setelah 1 jam belum diproses, periksa status pembayaran di menu Pesanan dan kirim bukti bayar ke tim kami.",
+    "category": "pengiriman"
+  },
+  {
+    "id": "KB-033",
+    "title": "Lupa password dan email reset tidak masuk",
+    "body": "Periksa folder spam atau promosi di email. Jika tidak ada, pastikan email yang dimasukkan sama dengan email terdaftar, lalu minta kirim ulang tautan reset setelah 10 menit.",
+    "category": "akun"
+  },
+  {
+    "id": "KB-034",
+    "title": "Tidak bisa login padahal password benar",
+    "body": "Pastikan huruf besar-kecil password benar dan tidak ada spasi. Coba reset password. Jika akun terkunci karena terlalu banyak percobaan, tunggu 30 menit.",
+    "category": "akun"
+  },
+  {
+    "id": "KB-035",
+    "title": "Cara ganti nomor HP akun",
+    "body": "Ganti nomor HP di menu Profil > Keamanan setelah verifikasi kode OTP ke nomor lama. Jika nomor lama sudah tidak aktif, hubungi tim kami dengan foto KTP pemilik akun.",
+    "category": "akun"
+  },
+  {
+    "id": "KB-036",
+    "title": "Akun terkunci setelah salah password berkali-kali",
+    "body": "Akun terkunci otomatis selama 30 menit demi keamanan. Tunggu hingga waktu habis, lalu masuk dengan password yang benar atau gunakan lupa password.",
+    "category": "akun"
+  },
+  {
+    "id": "KB-037",
+    "title": "Cara ganti email akun",
+    "body": "Ganti email di menu Profil > Email. Kode verifikasi dikirim ke email baru. Pastikan email baru aktif sebelum mengganti.",
+    "category": "akun"
+  },
+  {
+    "id": "KB-038",
+    "title": "Akun cabang tidak bisa akses laporan",
+    "body": "Akses laporan diatur oleh pemilik toko di menu Pengaturan > Karyawan > Peran. Minta pemilik mengaktifkan izin Lihat Laporan untuk akun cabang tersebut.",
+    "category": "akun"
+  },
+  {
+    "id": "KB-039",
+    "title": "Cara menghapus akun toko lama",
+    "body": "Penghapusan akun bersifat permanen dan menghapus data toko. Ajukan lewat menu Profil > Hapus Akun dan konfirmasi dengan kode OTP. Data penjualan tidak dapat dipulihkan.",
+    "category": "akun"
+  },
+  {
+    "id": "KB-040",
+    "title": "Verifikasi akun gagal terus",
+    "body": "Pastikan foto KTP jelas, tidak buram dan tidak terpotong. Gunakan pencahayaan cukup dan unggah ulang. Jika tetap gagal setelah 3 kali, hubungi tim kami.",
+    "category": "akun"
+  },
+  {
+    "id": "KB-041",
+    "title": "Cara mengunduh laporan penjualan PDF",
+    "body": "Buka menu Laporan > Penjualan, pilih periode harian, lalu tekan Unduh PDF. Laporan berisi ringkasan omzet, barang terlaris, dan metode pembayaran.",
+    "category": "fitur"
+  },
+  {
+    "id": "KB-042",
+    "title": "Pengingat stok menipis otomatis",
+    "body": "Aktifkan pengingat di menu Pengaturan > Notifikasi > Stok Menipis dan isi batas minimum per barang. Sistem mengirim pengingat saat stok mencapai batas.",
+    "category": "fitur"
+  },
+  {
+    "id": "KB-043",
+    "title": "Fitur diskon pelanggan langganan",
+    "body": "Buat diskon di menu Promo > Tambah Promo, pilih jenis pelanggan langganan dan persentase diskon. Diskon berlaku otomatis di kasir saat pelanggan dipilih.",
+    "category": "fitur"
+  },
+  {
+    "id": "KB-044",
+    "title": "Apakah kasir bisa dipakai offline",
+    "body": "Kasir bisa dipakai offline untuk transaksi tunai. Data tersimpan di HP dan tersinkron otomatis saat internet kembali. Pembayaran non-tunai tetap butuh internet.",
+    "category": "fitur"
+  },
+  {
+    "id": "KB-045",
+    "title": "Cara mencetak label harga barang",
+    "body": "Buka menu Barang > pilih barang > Cetak Label. Pilih ukuran label dan jumlah, lalu cetak ke printer yang terhubung. Label berisi nama, harga, dan barcode.",
+    "category": "fitur"
+  },
+  {
+    "id": "KB-046",
+    "title": "Mode gelap untuk aplikasi kasir",
+    "body": "Aktifkan mode gelap di menu Pengaturan > Tampilan > Mode Gelap. Mode ini membantu saat berjualan malam hari dan menghemat baterai.",
+    "category": "fitur"
+  },
+  {
+    "id": "KB-047",
+    "title": "Tombol cepat untuk barang yang sering terjual",
+    "body": "Tambahkan barang favorit di menu Kasir > Favorit. Barang favorit muncul sebagai tombol cepat di layar kasir sehingga transaksi lebih cepat.",
+    "category": "fitur"
+  },
+  {
+    "id": "KB-048",
+    "title": "Ekspor laporan ke Excel",
+    "body": "Buka menu Laporan, pilih jenis laporan, lalu tekan Ekspor Excel. File dapat dibuka di aplikasi spreadsheet dan berisi semua baris transaksi pada periode yang dipilih.",
+    "category": "fitur"
+  }
+]

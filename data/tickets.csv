@@ -1,0 +1,1201 @@
+id,text,category,priority,sentiment,channel
+TKT-0001,saya usul ada pengingat otomatis kalau stok susu menipis,fitur,rendah,netral,whatsapp
+TKT-0002,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,whatsapp
+TKT-0003,akun saya terkunci setelah salah password 20 kali,akun,tinggi,negatif,whatsapp
+TKT-0004,"struk yang keluar terpotong, hanya setengah saja darurat, saya rugi besar kalau tidak cepat selesai",bug_kasir,urgent,negatif,whatsapp
+TKT-0005,"mohon bantu, stok susu saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,whatsapp
+TKT-0006,"saya Bu Ratna, mau ganti email akun ke yang baru",akun,tinggi,negatif,aplikasi
+TKT-0007,saya sudah transfer Rp 100.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,aplikasi
+TKT-0008,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,telepon
+TKT-0009,stok rokok tercatat 3 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,whatsapp
+TKT-0010,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,telepon
+TKT-0011,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,email
+TKT-0012,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,telepon
+TKT-0013,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,whatsapp
+TKT-0014,saya usul ada pengingat otomatis kalau stok susu menipis,fitur,rendah,netral,aplikasi
+TKT-0015,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,email
+TKT-0016,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,aplikasi
+TKT-0017,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 4 kali",bug_kasir,tinggi,negatif,email
+TKT-0018,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,email
+TKT-0019,saya mau fitur cetak label harga untuk barang air mineral,fitur,rendah,positif,aplikasi
+TKT-0020,"invoice ORD-1117 nominalnya Rp 75.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,whatsapp
+TKT-0021,saldo kasir tidak cocok Rp 25.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-0022,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,whatsapp
+TKT-0023,usulan: tombol cepat untuk barang garam yang sering terjual,fitur,rendah,netral,whatsapp
+TKT-0024,"saya Pak Dedi, pembayaran Rp 25.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,telepon
+TKT-0025,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,whatsapp
+TKT-0026,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 75.000",tagihan,normal,negatif,email
+TKT-0027,"pesanan ORD-7396 sudah 10 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,telepon
+TKT-0028,"stok biskuit sudah habis, kapan ada pengingat stok menipis",stok,normal,positif,whatsapp
+TKT-0029,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,whatsapp
+TKT-0030,saldo kasir tidak cocok Rp 75.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,email
+TKT-0031,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,email
+TKT-0032,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,whatsapp
+TKT-0033,"tolong cek, saya bayar Rp 25.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,email
+TKT-0034,stok air mineral di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,whatsapp
+TKT-0035,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,email
+TKT-0036,barang telur masuk 10 tapi tidak muncul di daftar stok,stok,normal,netral,whatsapp
+TKT-0037,"saya Bu Dewi, pembayaran Rp 10.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,aplikasi
+TKT-0038,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,email
+TKT-0039,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,whatsapp
+TKT-0040,stok opname tepung terigu selisih 19 dengan catatan aplikasi,stok,normal,netral,email
+TKT-0041,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,telepon
+TKT-0042,apakah bisa kasir dipakai offline saat internet mati,fitur,rendah,positif,telepon
+TKT-0043,barang tepung terigu masuk 14 tapi tidak muncul di daftar stok,stok,normal,netral,aplikasi
+TKT-0044,stok rokok tercatat 10 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,aplikasi
+TKT-0045,"kenapa tagihan saya double, sudah bayar Rp 150.000 tapi masih ditagih lagi",tagihan,normal,negatif,whatsapp
+TKT-0046,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,email
+TKT-0047,"stok rokok sudah habis, kapan ada pengingat stok menipis",stok,normal,netral,aplikasi
+TKT-0048,"pesanan ORD-7888 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,email
+TKT-0049,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,aplikasi
+TKT-0050,saya mau batalkan pesanan ORD-3780 karena pengiriman terlalu lama,pengiriman,normal,negatif,aplikasi
+TKT-0051,"saya sudah transfer Rp 75.000 untuk langganan tapi status masih belum aktif ini mendesak, toko saya tidak bisa beroperasi",tagihan,urgent,negatif,telepon
+TKT-0052,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,email
+TKT-0053,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,netral,whatsapp
+TKT-0054,pesanan ORD-9270 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,telepon
+TKT-0055,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,email
+TKT-0056,"saya salah input stok sabun, bagaimana cara memperbaikinya",stok,normal,netral,email
+TKT-0057,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,telepon
+TKT-0058,"pesanan ORD-1320 sudah 20 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,whatsapp
+TKT-0059,barang garam masuk 9 tapi tidak muncul di daftar stok,stok,normal,netral,telepon
+TKT-0060,"stok mie instan sudah habis, kapan ada pengingat stok menipis darurat, saya rugi besar kalau tidak cepat selesai",stok,urgent,netral,whatsapp
+TKT-0061,"saya Mbak Rina, pembayaran Rp 50.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,email
+TKT-0062,"barang pesanan ORD-7906 datang rusak, bagaimana cara komplain",pengiriman,normal,negatif,telepon
+TKT-0063,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 75.000",tagihan,normal,negatif,email
+TKT-0064,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 17 kali",bug_kasir,tinggi,negatif,email
+TKT-0065,"pesanan ORD-3683 salah alamat, tolong diubah sebelum dikirim tolong segera, saya tidak bisa jualan hari ini",pengiriman,urgent,negatif,aplikasi
+TKT-0066,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,aplikasi
+TKT-0067,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,positif,aplikasi
+TKT-0068,"saya Pak Slamet, pembayaran Rp 200.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,telepon
+TKT-0069,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,aplikasi
+TKT-0070,stok opname susu selisih 16 dengan catatan aplikasi,stok,normal,netral,aplikasi
+TKT-0071,"tolong cek, saya bayar Rp 500.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,aplikasi
+TKT-0072,"laporan stok susu tidak sesuai dengan yang saya hitung manual darurat, saya rugi besar kalau tidak cepat selesai",stok,urgent,netral,email
+TKT-0073,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,email
+TKT-0074,laporan stok biskuit tidak sesuai dengan yang saya hitung manual,stok,normal,netral,aplikasi
+TKT-0075,barang kopi masuk 5 tapi tidak muncul di daftar stok,stok,normal,netral,email
+TKT-0076,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,email
+TKT-0077,stok opname mie instan selisih 19 dengan catatan aplikasi,stok,normal,positif,whatsapp
+TKT-0078,"saya Pak Dedi, mau ganti email akun ke yang baru",akun,tinggi,negatif,telepon
+TKT-0079,"saya mau batalkan pesanan ORD-5136 karena pengiriman terlalu lama tolong segera, saya tidak bisa jualan hari ini",pengiriman,urgent,negatif,telepon
+TKT-0080,kurir belum mengambil pesanan ORD-3444 dari kemarin,pengiriman,normal,negatif,whatsapp
+TKT-0081,saldo kasir tidak cocok Rp 75.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-0082,laporan stok sabun tidak sesuai dengan yang saya hitung manual,stok,normal,netral,whatsapp
+TKT-0083,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,telepon
+TKT-0084,"stok sabun habis tapi di aplikasi masih 4, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,email
+TKT-0085,"kurir belum mengambil pesanan ORD-5352 dari kemarin ini mendesak, toko saya tidak bisa beroperasi",pengiriman,urgent,negatif,aplikasi
+TKT-0086,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,aplikasi
+TKT-0087,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,aplikasi
+TKT-0088,"kenapa tagihan saya double, sudah bayar Rp 100.000 tapi masih ditagih lagi",tagihan,normal,negatif,telepon
+TKT-0089,saya mau tambah stok garam sebanyak 17 tapi tidak bisa disimpan,stok,normal,netral,whatsapp
+TKT-0090,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut tolong segera, saya tidak bisa jualan hari ini",bug_kasir,urgent,negatif,aplikasi
+TKT-0091,"mohon bantu, stok kecap saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,positif,aplikasi
+TKT-0092,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,aplikasi
+TKT-0093,saya mau batalkan pesanan ORD-3594 karena pengiriman terlalu lama,pengiriman,normal,negatif,telepon
+TKT-0094,saya sudah transfer Rp 25.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,aplikasi
+TKT-0095,"saya Mbak Tini, mau ganti email akun ke yang baru",akun,tinggi,negatif,telepon
+TKT-0096,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,aplikasi
+TKT-0097,tagihan ORD-3434 kok ada biaya tambahan Rp 500.000 yang tidak saya kenali,tagihan,normal,negatif,aplikasi
+TKT-0098,stok kecap tercatat 8 padahal gudang sudah kosong sejak kemarin,stok,normal,positif,telepon
+TKT-0099,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,email
+TKT-0100,"pesanan ORD-8213 sudah 5 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,telepon
+TKT-0101,"mohon periksa invoice ORD-8692, totalnya Rp 25.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,telepon
+TKT-0102,"saya usul ada pengingat otomatis kalau stok kecap menipis tolong segera, saya tidak bisa jualan hari ini",fitur,urgent,positif,aplikasi
+TKT-0103,saldo kasir tidak cocok Rp 25.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,whatsapp
+TKT-0104,"minta rincian tagihan bulan ini, total Rp 150.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,telepon
+TKT-0105,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,email
+TKT-0106,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,telepon
+TKT-0107,stok minyak goreng tercatat 20 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,aplikasi
+TKT-0108,"pesanan ORD-2747 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,aplikasi
+TKT-0109,"saya Pak Dedi, mau ganti email akun ke yang baru tolong segera, saya tidak bisa jualan hari ini",akun,urgent,negatif,telepon
+TKT-0110,stok opname air mineral selisih 10 dengan catatan aplikasi,stok,normal,netral,email
+TKT-0111,saya usul ada pengingat otomatis kalau stok beras menipis,fitur,rendah,netral,whatsapp
+TKT-0112,"mohon bantu, stok garam saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,aplikasi
+TKT-0113,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,aplikasi
+TKT-0114,"tolong cek, saya bayar Rp 75.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,telepon
+TKT-0115,tagihan ORD-7038 kok ada biaya tambahan Rp 500.000 yang tidak saya kenali,tagihan,normal,negatif,aplikasi
+TKT-0116,saya sudah transfer Rp 150.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,telepon
+TKT-0117,saya mau fitur cetak label harga untuk barang garam,fitur,rendah,netral,telepon
+TKT-0118,"kenapa tagihan saya double, sudah bayar Rp 200.000 tapi masih ditagih lagi",tagihan,normal,negatif,telepon
+TKT-0119,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif mohon segera ditangani, pelanggan sudah marah besar",akun,urgent,negatif,email
+TKT-0120,saya mau batalkan pesanan ORD-7018 karena pengiriman terlalu lama,pengiriman,normal,negatif,aplikasi
+TKT-0121,"saya Bu Dewi, pembayaran Rp 25.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,whatsapp
+TKT-0122,"minta rincian tagihan bulan ini, total Rp 75.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,email
+TKT-0123,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,email
+TKT-0124,"saya Mbak Rina, tagihan langganan bulan ini kok naik jadi Rp 150.000 padahal paket saya yang lama",tagihan,normal,negatif,email
+TKT-0125,"stok garam habis tapi di aplikasi masih 17, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,whatsapp
+TKT-0126,"pesanan ORD-8504 sudah dibayar Rp 100.000 tapi belum diproses darurat, saya rugi besar kalau tidak cepat selesai",pengiriman,urgent,negatif,telepon
+TKT-0127,kurir belum mengambil pesanan ORD-2323 dari kemarin,pengiriman,normal,negatif,whatsapp
+TKT-0128,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,telepon
+TKT-0129,"kenapa tagihan saya double, sudah bayar Rp 200.000 tapi masih ditagih lagi",tagihan,normal,negatif,telepon
+TKT-0130,"pengiriman ORD-7992 terlambat 12 hari, pelanggan minta refund",pengiriman,normal,negatif,aplikasi
+TKT-0131,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus mohon segera ditangani, pelanggan sudah marah besar",bug_kasir,urgent,negatif,email
+TKT-0132,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,telepon
+TKT-0133,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,positif,telepon
+TKT-0134,saldo kasir tidak cocok Rp 25.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-0135,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,aplikasi
+TKT-0136,"mohon bantu, stok mie instan saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,whatsapp
+TKT-0137,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 200.000",tagihan,normal,negatif,aplikasi
+TKT-0138,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,positif,whatsapp
+TKT-0139,"saya salah input stok garam, bagaimana cara memperbaikinya",stok,normal,netral,whatsapp
+TKT-0140,"stok sabun sudah habis, kapan ada pengingat stok menipis darurat, saya rugi besar kalau tidak cepat selesai",stok,urgent,netral,whatsapp
+TKT-0141,saya sudah transfer Rp 50.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,whatsapp
+TKT-0142,"pengiriman ORD-9725 terlambat 9 hari, pelanggan minta refund",pengiriman,normal,negatif,aplikasi
+TKT-0143,"saya Pak Dedi, pembayaran Rp 200.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,aplikasi
+TKT-0144,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,aplikasi
+TKT-0145,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,telepon
+TKT-0146,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,whatsapp
+TKT-0147,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,email
+TKT-0148,stok opname teh selisih 17 dengan catatan aplikasi,stok,normal,netral,telepon
+TKT-0149,"tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk darurat, saya rugi besar kalau tidak cepat selesai",fitur,urgent,netral,aplikasi
+TKT-0150,"saya lupa password akun, email reset tidak masuk-masuk mohon segera ditangani, pelanggan sudah marah besar",akun,urgent,negatif,aplikasi
+TKT-0151,"kenapa tagihan saya double, sudah bayar Rp 500.000 tapi masih ditagih lagi",tagihan,normal,negatif,email
+TKT-0152,laporan stok teh tidak sesuai dengan yang saya hitung manual,stok,normal,netral,whatsapp
+TKT-0153,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,email
+TKT-0154,"mohon bantu, stok kecap saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,whatsapp
+TKT-0155,stok kecap di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,email
+TKT-0156,barang kecap masuk 11 tapi tidak muncul di daftar stok,stok,normal,netral,aplikasi
+TKT-0157,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,email
+TKT-0158,"saya salah input stok tepung terigu, bagaimana cara memperbaikinya",stok,normal,netral,whatsapp
+TKT-0159,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,email
+TKT-0160,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,telepon
+TKT-0161,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,telepon
+TKT-0162,"pesanan ORD-4271 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,whatsapp
+TKT-0163,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,email
+TKT-0164,"kurir belum mengambil pesanan ORD-1436 dari kemarin mohon segera ditangani, pelanggan sudah marah besar",pengiriman,urgent,negatif,email
+TKT-0165,kurir belum mengambil pesanan ORD-6221 dari kemarin,pengiriman,normal,negatif,aplikasi
+TKT-0166,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,whatsapp
+TKT-0167,"saya Bu Dewi, tagihan langganan bulan ini kok naik jadi Rp 50.000 padahal paket saya yang lama",tagihan,normal,negatif,aplikasi
+TKT-0168,"kasir error saat hitung kembalian, pelanggan komplain darurat, saya rugi besar kalau tidak cepat selesai",bug_kasir,urgent,negatif,whatsapp
+TKT-0169,"saya mau ekspor laporan ke Excel, apakah sudah bisa mohon segera ditangani, pelanggan sudah marah besar",fitur,urgent,positif,telepon
+TKT-0170,saldo kasir tidak cocok Rp 25.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,whatsapp
+TKT-0171,saya mau batalkan pesanan ORD-5155 karena pengiriman terlalu lama,pengiriman,normal,negatif,whatsapp
+TKT-0172,stok opname kopi selisih 3 dengan catatan aplikasi,stok,normal,netral,email
+TKT-0173,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,whatsapp
+TKT-0174,stok opname telur selisih 11 dengan catatan aplikasi,stok,normal,netral,telepon
+TKT-0175,"stok telur habis tapi di aplikasi masih 3, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,whatsapp
+TKT-0176,"stok santan sudah habis, kapan ada pengingat stok menipis",stok,normal,netral,aplikasi
+TKT-0177,"saya Pak Budi, pembayaran Rp 50.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,whatsapp
+TKT-0178,barang santan masuk 16 tapi tidak muncul di daftar stok,stok,normal,positif,aplikasi
+TKT-0179,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,email
+TKT-0180,"mohon periksa invoice ORD-3068, totalnya Rp 10.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,aplikasi
+TKT-0181,"stok beras sudah habis, kapan ada pengingat stok menipis",stok,normal,netral,email
+TKT-0182,"akun cabang saya tidak bisa akses laporan penjualan ini mendesak, toko saya tidak bisa beroperasi",akun,urgent,negatif,telepon
+TKT-0183,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,aplikasi
+TKT-0184,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,whatsapp
+TKT-0185,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,email
+TKT-0186,stok kopi tercatat 9 padahal gudang sudah kosong sejak kemarin,stok,normal,positif,aplikasi
+TKT-0187,pesanan ORD-6067 sudah dibayar Rp 25.000 tapi belum diproses,pengiriman,normal,negatif,telepon
+TKT-0188,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,aplikasi
+TKT-0189,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,whatsapp
+TKT-0190,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 50.000",tagihan,normal,negatif,email
+TKT-0191,stok minyak goreng tercatat 19 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,whatsapp
+TKT-0192,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif tolong segera, saya tidak bisa jualan hari ini",akun,urgent,negatif,whatsapp
+TKT-0193,"invoice ORD-1496 nominalnya Rp 200.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,aplikasi
+TKT-0194,"saya mau fitur cetak label harga untuk barang tepung terigu tolong segera, saya tidak bisa jualan hari ini",fitur,urgent,positif,telepon
+TKT-0195,saya mau batalkan pesanan ORD-6121 karena pengiriman terlalu lama,pengiriman,normal,negatif,aplikasi
+TKT-0196,pesanan ORD-4960 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,telepon
+TKT-0197,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,email
+TKT-0198,laporan stok rokok tidak sesuai dengan yang saya hitung manual,stok,normal,netral,aplikasi
+TKT-0199,"pesanan ORD-4944 sudah 8 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,whatsapp
+TKT-0200,tagihan ORD-9793 kok ada biaya tambahan Rp 100.000 yang tidak saya kenali,tagihan,normal,negatif,telepon
+TKT-0201,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,email
+TKT-0202,stok minyak goreng tercatat 16 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,whatsapp
+TKT-0203,saldo kasir tidak cocok Rp 150.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-0204,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,email
+TKT-0205,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,aplikasi
+TKT-0206,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,whatsapp
+TKT-0207,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,whatsapp
+TKT-0208,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,whatsapp
+TKT-0209,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 15 kali",bug_kasir,tinggi,negatif,telepon
+TKT-0210,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,telepon
+TKT-0211,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,aplikasi
+TKT-0212,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,aplikasi
+TKT-0213,stok opname biskuit selisih 13 dengan catatan aplikasi,stok,normal,netral,aplikasi
+TKT-0214,stok kecap di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,whatsapp
+TKT-0215,"saya salah input stok susu, bagaimana cara memperbaikinya",stok,normal,netral,aplikasi
+TKT-0216,saldo kasir tidak cocok Rp 75.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,email
+TKT-0217,"kenapa tagihan saya double, sudah bayar Rp 500.000 tapi masih ditagih lagi ini mendesak, toko saya tidak bisa beroperasi",tagihan,urgent,negatif,telepon
+TKT-0218,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,whatsapp
+TKT-0219,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,positif,telepon
+TKT-0220,pesanan ORD-1151 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,whatsapp
+TKT-0221,barang biskuit masuk 16 tapi tidak muncul di daftar stok,stok,normal,netral,aplikasi
+TKT-0222,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,email
+TKT-0223,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan tolong segera, saya tidak bisa jualan hari ini",bug_kasir,urgent,negatif,email
+TKT-0224,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,aplikasi
+TKT-0225,"barang gula masuk 9 tapi tidak muncul di daftar stok tolong segera, saya tidak bisa jualan hari ini",stok,urgent,netral,email
+TKT-0226,pesanan ORD-5833 sudah dibayar Rp 25.000 tapi belum diproses,pengiriman,normal,negatif,email
+TKT-0227,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,email
+TKT-0228,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan ini mendesak, toko saya tidak bisa beroperasi",bug_kasir,urgent,negatif,email
+TKT-0229,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,telepon
+TKT-0230,"tolong cek, saya bayar Rp 500.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,aplikasi
+TKT-0231,"bisakah ditambahkan laporan penjualan harian dalam bentuk PDF darurat, saya rugi besar kalau tidak cepat selesai",fitur,urgent,netral,whatsapp
+TKT-0232,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,email
+TKT-0233,"usulan: tombol cepat untuk barang kecap yang sering terjual ini mendesak, toko saya tidak bisa beroperasi",fitur,urgent,netral,aplikasi
+TKT-0234,"mohon periksa invoice ORD-4648, totalnya Rp 50.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,aplikasi
+TKT-0235,pesanan ORD-5055 sudah dibayar Rp 75.000 tapi belum diproses,pengiriman,normal,negatif,aplikasi
+TKT-0236,"saldo kasir tidak cocok Rp 10.000 setelah tutup toko semalam tolong segera, saya tidak bisa jualan hari ini",bug_kasir,urgent,negatif,telepon
+TKT-0237,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,whatsapp
+TKT-0238,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,email
+TKT-0239,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,email
+TKT-0240,usulan: tombol cepat untuk barang biskuit yang sering terjual,fitur,rendah,netral,telepon
+TKT-0241,pesanan ORD-9813 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,email
+TKT-0242,saya mau tambah stok beras sebanyak 19 tapi tidak bisa disimpan,stok,normal,netral,aplikasi
+TKT-0243,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,email
+TKT-0244,tagihan ORD-4082 kok ada biaya tambahan Rp 25.000 yang tidak saya kenali,tagihan,normal,negatif,email
+TKT-0245,"mohon cek resi pesanan ORD-4470, tidak bisa dilacak",pengiriman,normal,negatif,whatsapp
+TKT-0246,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,telepon
+TKT-0247,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,telepon
+TKT-0248,stok opname rokok selisih 20 dengan catatan aplikasi,stok,normal,netral,whatsapp
+TKT-0249,stok garam tercatat 8 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,email
+TKT-0250,pesanan ORD-9005 sudah dibayar Rp 100.000 tapi belum diproses,pengiriman,normal,negatif,aplikasi
+TKT-0251,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,whatsapp
+TKT-0252,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,positif,telepon
+TKT-0253,"stok biskuit habis tapi di aplikasi masih 2, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,whatsapp
+TKT-0254,"saya Bu Yuni, mau ganti email akun ke yang baru",akun,tinggi,negatif,email
+TKT-0255,"kenapa tagihan saya double, sudah bayar Rp 75.000 tapi masih ditagih lagi",tagihan,normal,negatif,aplikasi
+TKT-0256,"stok air mineral sudah habis, kapan ada pengingat stok menipis",stok,normal,netral,aplikasi
+TKT-0257,saya usul ada pengingat otomatis kalau stok beras menipis,fitur,rendah,netral,whatsapp
+TKT-0258,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,netral,whatsapp
+TKT-0259,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,aplikasi
+TKT-0260,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,email
+TKT-0261,usulan: tombol cepat untuk barang sabun yang sering terjual,fitur,rendah,netral,aplikasi
+TKT-0262,pesanan ORD-1879 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,whatsapp
+TKT-0263,laporan stok kecap tidak sesuai dengan yang saya hitung manual,stok,normal,netral,email
+TKT-0264,stok garam tercatat 4 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,email
+TKT-0265,saya usul ada pengingat otomatis kalau stok susu menipis,fitur,rendah,netral,whatsapp
+TKT-0266,"saya Bu Dewi, tagihan langganan bulan ini kok naik jadi Rp 150.000 padahal paket saya yang lama",tagihan,normal,negatif,email
+TKT-0267,saya mau batalkan pesanan ORD-1430 karena pengiriman terlalu lama,pengiriman,normal,negatif,whatsapp
+TKT-0268,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,whatsapp
+TKT-0269,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,email
+TKT-0270,"mohon periksa invoice ORD-5911, totalnya Rp 200.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,aplikasi
+TKT-0271,stok opname biskuit selisih 5 dengan catatan aplikasi,stok,normal,positif,telepon
+TKT-0272,laporan stok rokok tidak sesuai dengan yang saya hitung manual,stok,normal,netral,email
+TKT-0273,"mohon bantu, stok telur saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,aplikasi
+TKT-0274,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,whatsapp
+TKT-0275,akun saya terkunci setelah salah password 8 kali,akun,tinggi,negatif,aplikasi
+TKT-0276,saya usul ada pengingat otomatis kalau stok biskuit menipis,fitur,rendah,positif,telepon
+TKT-0277,kurir belum mengambil pesanan ORD-9755 dari kemarin,pengiriman,normal,negatif,telepon
+TKT-0278,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,whatsapp
+TKT-0279,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,email
+TKT-0280,"barang pesanan ORD-6651 datang rusak, bagaimana cara komplain",pengiriman,normal,negatif,aplikasi
+TKT-0281,kurir belum mengambil pesanan ORD-6110 dari kemarin,pengiriman,normal,negatif,email
+TKT-0282,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,aplikasi
+TKT-0283,"kenapa tagihan saya double, sudah bayar Rp 25.000 tapi masih ditagih lagi",tagihan,normal,negatif,email
+TKT-0284,stok santan tercatat 7 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,telepon
+TKT-0285,"invoice ORD-7370 nominalnya Rp 200.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,email
+TKT-0286,stok kopi di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,positif,telepon
+TKT-0287,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,telepon
+TKT-0288,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif mohon segera ditangani, pelanggan sudah marah besar",akun,urgent,negatif,whatsapp
+TKT-0289,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,telepon
+TKT-0290,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,aplikasi
+TKT-0291,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,telepon
+TKT-0292,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,telepon
+TKT-0293,pesanan ORD-5785 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,aplikasi
+TKT-0294,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,aplikasi
+TKT-0295,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,email
+TKT-0296,"stok susu habis tapi di aplikasi masih 16, jadi saya jual ke pelanggan ternyata kosong",stok,normal,positif,email
+TKT-0297,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,email
+TKT-0298,"invoice ORD-6302 nominalnya Rp 50.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,aplikasi
+TKT-0299,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,email
+TKT-0300,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,aplikasi
+TKT-0301,usulan: tombol cepat untuk barang santan yang sering terjual,fitur,rendah,netral,aplikasi
+TKT-0302,saya mau batalkan pesanan ORD-8511 karena pengiriman terlalu lama,pengiriman,normal,negatif,telepon
+TKT-0303,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,email
+TKT-0304,"verifikasi akun saya gagal terus, KTP sudah di-upload ini mendesak, toko saya tidak bisa beroperasi",akun,urgent,negatif,telepon
+TKT-0305,"pesanan ORD-5945 sudah 7 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,aplikasi
+TKT-0306,"minta rincian tagihan bulan ini, total Rp 150.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,aplikasi
+TKT-0307,apakah bisa kasir dipakai offline saat internet mati,fitur,rendah,positif,email
+TKT-0308,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,telepon
+TKT-0309,saya sudah transfer Rp 25.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,aplikasi
+TKT-0310,"struk yang keluar terpotong, hanya setengah saja ini mendesak, toko saya tidak bisa beroperasi",bug_kasir,urgent,negatif,telepon
+TKT-0311,"stok opname teh selisih 8 dengan catatan aplikasi tolong segera, saya tidak bisa jualan hari ini",stok,urgent,positif,whatsapp
+TKT-0312,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,whatsapp
+TKT-0313,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,email
+TKT-0314,"usulan: tombol cepat untuk barang beras yang sering terjual darurat, saya rugi besar kalau tidak cepat selesai",fitur,urgent,netral,whatsapp
+TKT-0315,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,email
+TKT-0316,"kurir belum mengambil pesanan ORD-5295 dari kemarin tolong segera, saya tidak bisa jualan hari ini",pengiriman,urgent,negatif,telepon
+TKT-0317,"saya Bu Ratna, mau ganti email akun ke yang baru",akun,tinggi,negatif,email
+TKT-0318,stok minyak goreng di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,whatsapp
+TKT-0319,"stok tepung terigu sudah habis, kapan ada pengingat stok menipis",stok,normal,positif,whatsapp
+TKT-0320,saya mau tambah stok gula sebanyak 7 tapi tidak bisa disimpan,stok,normal,netral,aplikasi
+TKT-0321,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,aplikasi
+TKT-0322,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,telepon
+TKT-0323,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,whatsapp
+TKT-0324,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,telepon
+TKT-0325,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,aplikasi
+TKT-0326,stok air mineral di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,whatsapp
+TKT-0327,kurir belum mengambil pesanan ORD-6362 dari kemarin,pengiriman,normal,negatif,whatsapp
+TKT-0328,stok opname sabun selisih 13 dengan catatan aplikasi,stok,normal,netral,email
+TKT-0329,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,whatsapp
+TKT-0330,"stok kecap habis tapi di aplikasi masih 8, jadi saya jual ke pelanggan ternyata kosong",stok,normal,positif,telepon
+TKT-0331,"mohon periksa invoice ORD-1719, totalnya Rp 25.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,telepon
+TKT-0332,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,whatsapp
+TKT-0333,pesanan ORD-6161 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,aplikasi
+TKT-0334,"saya salah input stok tepung terigu, bagaimana cara memperbaikinya",stok,normal,netral,email
+TKT-0335,"mohon periksa invoice ORD-7660, totalnya Rp 150.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,email
+TKT-0336,"pesanan ORD-2481 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,aplikasi
+TKT-0337,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,netral,telepon
+TKT-0338,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,telepon
+TKT-0339,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,whatsapp
+TKT-0340,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,whatsapp
+TKT-0341,"kenapa tagihan saya double, sudah bayar Rp 50.000 tapi masih ditagih lagi",tagihan,normal,negatif,telepon
+TKT-0342,"mohon periksa invoice ORD-9128, totalnya Rp 200.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,telepon
+TKT-0343,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,whatsapp
+TKT-0344,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,telepon
+TKT-0345,"kenapa tagihan saya double, sudah bayar Rp 50.000 tapi masih ditagih lagi",tagihan,normal,negatif,email
+TKT-0346,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,aplikasi
+TKT-0347,"pesanan ORD-4588 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,aplikasi
+TKT-0348,"tolong cek, saya bayar Rp 75.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,email
+TKT-0349,stok beras tercatat 13 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,email
+TKT-0350,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,email
+TKT-0351,"akun saya terkunci setelah salah password 3 kali ini mendesak, toko saya tidak bisa beroperasi",akun,urgent,negatif,email
+TKT-0352,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 150.000",tagihan,normal,negatif,email
+TKT-0353,"stok teh habis tapi di aplikasi masih 18, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,aplikasi
+TKT-0354,usulan: tombol cepat untuk barang kopi yang sering terjual,fitur,rendah,positif,telepon
+TKT-0355,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,telepon
+TKT-0356,"barang mie instan masuk 20 tapi tidak muncul di daftar stok mohon segera ditangani, pelanggan sudah marah besar",stok,urgent,netral,email
+TKT-0357,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,netral,email
+TKT-0358,saya usul ada pengingat otomatis kalau stok rokok menipis,fitur,rendah,netral,aplikasi
+TKT-0359,stok gula di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,telepon
+TKT-0360,"pengiriman ORD-8855 terlambat 20 hari, pelanggan minta refund",pengiriman,normal,negatif,email
+TKT-0361,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,whatsapp
+TKT-0362,"minta rincian tagihan bulan ini, total Rp 50.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,whatsapp
+TKT-0363,laporan stok biskuit tidak sesuai dengan yang saya hitung manual,stok,normal,netral,whatsapp
+TKT-0364,"minta rincian tagihan bulan ini, total Rp 200.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,aplikasi
+TKT-0365,saldo kasir tidak cocok Rp 500.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-0366,tagihan ORD-2589 kok ada biaya tambahan Rp 75.000 yang tidak saya kenali,tagihan,normal,negatif,aplikasi
+TKT-0367,"tolong cek, saya bayar Rp 200.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,aplikasi
+TKT-0368,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 150.000",tagihan,normal,negatif,whatsapp
+TKT-0369,"saya salah input stok susu, bagaimana cara memperbaikinya tolong segera, saya tidak bisa jualan hari ini",stok,urgent,positif,aplikasi
+TKT-0370,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,telepon
+TKT-0371,akun saya terkunci setelah salah password 3 kali,akun,tinggi,negatif,email
+TKT-0372,"tolong cek, saya bayar Rp 75.000 lewat transfer tapi belum masuk tolong segera, saya tidak bisa jualan hari ini",tagihan,urgent,negatif,telepon
+TKT-0373,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,telepon
+TKT-0374,"akun cabang saya tidak bisa akses laporan penjualan ini mendesak, toko saya tidak bisa beroperasi",akun,urgent,negatif,email
+TKT-0375,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,aplikasi
+TKT-0376,"pesanan ORD-1613 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,email
+TKT-0377,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,whatsapp
+TKT-0378,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,whatsapp
+TKT-0379,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,whatsapp
+TKT-0380,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,email
+TKT-0381,"tagihan ORD-9589 kok ada biaya tambahan Rp 50.000 yang tidak saya kenali ini mendesak, toko saya tidak bisa beroperasi",tagihan,urgent,negatif,email
+TKT-0382,saya sudah transfer Rp 10.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,telepon
+TKT-0383,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,telepon
+TKT-0384,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,whatsapp
+TKT-0385,"stok beras habis tapi di aplikasi masih 9, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,aplikasi
+TKT-0386,usulan: tombol cepat untuk barang gula yang sering terjual,fitur,rendah,netral,whatsapp
+TKT-0387,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,telepon
+TKT-0388,stok opname sabun selisih 2 dengan catatan aplikasi,stok,normal,netral,aplikasi
+TKT-0389,"saya tidak bisa tambah karyawan ke akun toko saya mohon segera ditangani, pelanggan sudah marah besar",akun,urgent,negatif,aplikasi
+TKT-0390,barang sabun masuk 18 tapi tidak muncul di daftar stok,stok,normal,netral,telepon
+TKT-0391,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,telepon
+TKT-0392,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,netral,aplikasi
+TKT-0393,"saya Mbak Rina, mau ganti email akun ke yang baru",akun,tinggi,negatif,aplikasi
+TKT-0394,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,telepon
+TKT-0395,"mohon bantu, stok sabun saya minus, padahal tidak pernah jual sebanyak itu tolong segera, saya tidak bisa jualan hari ini",stok,urgent,netral,email
+TKT-0396,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,email
+TKT-0397,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,email
+TKT-0398,"tolong cek, saya bayar Rp 150.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,email
+TKT-0399,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,telepon
+TKT-0400,saya mau batalkan pesanan ORD-9745 karena pengiriman terlalu lama,pengiriman,normal,negatif,whatsapp
+TKT-0401,stok gula tercatat 9 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,email
+TKT-0402,"saya Bu Yuni, pembayaran Rp 50.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,aplikasi
+TKT-0403,pesanan ORD-3192 sudah dibayar Rp 200.000 tapi belum diproses,pengiriman,normal,negatif,telepon
+TKT-0404,stok opname kecap selisih 9 dengan catatan aplikasi,stok,normal,positif,whatsapp
+TKT-0405,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,aplikasi
+TKT-0406,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,telepon
+TKT-0407,"pengiriman ORD-3508 terlambat 8 hari, pelanggan minta refund",pengiriman,normal,negatif,whatsapp
+TKT-0408,"stok kopi sudah habis, kapan ada pengingat stok menipis",stok,normal,positif,whatsapp
+TKT-0409,stok biskuit di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,aplikasi
+TKT-0410,usulan: tombol cepat untuk barang mie instan yang sering terjual,fitur,rendah,netral,telepon
+TKT-0411,stok opname gula selisih 20 dengan catatan aplikasi,stok,normal,positif,whatsapp
+TKT-0412,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,aplikasi
+TKT-0413,"saya salah input stok kopi, bagaimana cara memperbaikinya",stok,normal,netral,telepon
+TKT-0414,saya usul ada pengingat otomatis kalau stok beras menipis,fitur,rendah,netral,aplikasi
+TKT-0415,saya usul ada pengingat otomatis kalau stok rokok menipis,fitur,rendah,netral,telepon
+TKT-0416,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,whatsapp
+TKT-0417,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,email
+TKT-0418,saya mau batalkan pesanan ORD-1753 karena pengiriman terlalu lama,pengiriman,normal,negatif,aplikasi
+TKT-0419,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 150.000",tagihan,normal,negatif,whatsapp
+TKT-0420,"mohon cek resi pesanan ORD-3435, tidak bisa dilacak",pengiriman,normal,negatif,whatsapp
+TKT-0421,"mohon periksa invoice ORD-3709, totalnya Rp 500.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,aplikasi
+TKT-0422,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,whatsapp
+TKT-0423,saya mau batalkan pesanan ORD-9166 karena pengiriman terlalu lama,pengiriman,normal,negatif,telepon
+TKT-0424,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,netral,aplikasi
+TKT-0425,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,telepon
+TKT-0426,"stok biskuit tercatat 5 padahal gudang sudah kosong sejak kemarin ini mendesak, toko saya tidak bisa beroperasi",stok,urgent,positif,aplikasi
+TKT-0427,saya mau fitur cetak label harga untuk barang air mineral,fitur,rendah,netral,telepon
+TKT-0428,tagihan ORD-2978 kok ada biaya tambahan Rp 75.000 yang tidak saya kenali,tagihan,normal,negatif,email
+TKT-0429,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,email
+TKT-0430,"pesanan ORD-8912 sudah 18 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,email
+TKT-0431,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,netral,email
+TKT-0432,"stok sabun sudah habis, kapan ada pengingat stok menipis",stok,normal,netral,aplikasi
+TKT-0433,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,email
+TKT-0434,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,netral,telepon
+TKT-0435,"saya mau ekspor laporan ke Excel, apakah sudah bisa ini mendesak, toko saya tidak bisa beroperasi",fitur,urgent,positif,whatsapp
+TKT-0436,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,aplikasi
+TKT-0437,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,telepon
+TKT-0438,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,aplikasi
+TKT-0439,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,aplikasi
+TKT-0440,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,whatsapp
+TKT-0441,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,aplikasi
+TKT-0442,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,email
+TKT-0443,"mohon periksa invoice ORD-9037, totalnya Rp 100.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,whatsapp
+TKT-0444,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,positif,telepon
+TKT-0445,"minta rincian tagihan bulan ini, total Rp 150.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,telepon
+TKT-0446,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,aplikasi
+TKT-0447,kurir belum mengambil pesanan ORD-1404 dari kemarin,pengiriman,normal,negatif,aplikasi
+TKT-0448,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,whatsapp
+TKT-0449,"mohon periksa invoice ORD-4453, totalnya Rp 25.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,telepon
+TKT-0450,saya sudah transfer Rp 25.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,aplikasi
+TKT-0451,"kenapa tagihan saya double, sudah bayar Rp 50.000 tapi masih ditagih lagi ini mendesak, toko saya tidak bisa beroperasi",tagihan,urgent,negatif,aplikasi
+TKT-0452,"pengiriman ORD-6183 terlambat 2 hari, pelanggan minta refund",pengiriman,normal,negatif,whatsapp
+TKT-0453,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,whatsapp
+TKT-0454,barang minyak goreng masuk 14 tapi tidak muncul di daftar stok,stok,normal,netral,telepon
+TKT-0455,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,email
+TKT-0456,"mohon bantu, stok teh saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,whatsapp
+TKT-0457,stok opname air mineral selisih 18 dengan catatan aplikasi,stok,normal,positif,aplikasi
+TKT-0458,saldo kasir tidak cocok Rp 500.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,aplikasi
+TKT-0459,saya sudah transfer Rp 150.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,email
+TKT-0460,tagihan ORD-6206 kok ada biaya tambahan Rp 75.000 yang tidak saya kenali,tagihan,normal,negatif,aplikasi
+TKT-0461,"tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk ini mendesak, toko saya tidak bisa beroperasi",fitur,urgent,netral,telepon
+TKT-0462,"mohon bantu, stok rokok saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,whatsapp
+TKT-0463,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,whatsapp
+TKT-0464,saya usul ada pengingat otomatis kalau stok gula menipis,fitur,rendah,netral,telepon
+TKT-0465,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,netral,telepon
+TKT-0466,stok tepung terigu tercatat 6 padahal gudang sudah kosong sejak kemarin,stok,normal,positif,email
+TKT-0467,"apakah ada rencana fitur loyalty poin untuk pelanggan mohon segera ditangani, pelanggan sudah marah besar",fitur,urgent,positif,email
+TKT-0468,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,aplikasi
+TKT-0469,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 100.000",tagihan,normal,negatif,telepon
+TKT-0470,laporan stok minyak goreng tidak sesuai dengan yang saya hitung manual,stok,normal,netral,aplikasi
+TKT-0471,saya mau batalkan pesanan ORD-8207 karena pengiriman terlalu lama,pengiriman,normal,negatif,aplikasi
+TKT-0472,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,aplikasi
+TKT-0473,saya usul ada pengingat otomatis kalau stok biskuit menipis,fitur,rendah,netral,whatsapp
+TKT-0474,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 3 kali",bug_kasir,tinggi,negatif,email
+TKT-0475,"mohon periksa invoice ORD-1305, totalnya Rp 200.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,email
+TKT-0476,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,email
+TKT-0477,"akun saya dipakai orang lain, ada transaksi yang bukan saya darurat, saya rugi besar kalau tidak cepat selesai",akun,urgent,negatif,telepon
+TKT-0478,saldo kasir tidak cocok Rp 200.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,whatsapp
+TKT-0479,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,telepon
+TKT-0480,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,telepon
+TKT-0481,laporan stok kopi tidak sesuai dengan yang saya hitung manual,stok,normal,positif,whatsapp
+TKT-0482,laporan stok garam tidak sesuai dengan yang saya hitung manual,stok,normal,netral,whatsapp
+TKT-0483,"saya lupa password akun, email reset tidak masuk-masuk darurat, saya rugi besar kalau tidak cepat selesai",akun,urgent,negatif,aplikasi
+TKT-0484,stok air mineral tercatat 8 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,telepon
+TKT-0485,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,telepon
+TKT-0486,"tolong tambahkan fitur diskon khusus pelanggan langganan darurat, saya rugi besar kalau tidak cepat selesai",fitur,urgent,netral,whatsapp
+TKT-0487,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,telepon
+TKT-0488,"kenapa tagihan saya double, sudah bayar Rp 150.000 tapi masih ditagih lagi",tagihan,normal,negatif,telepon
+TKT-0489,"akun saya dipakai orang lain, ada transaksi yang bukan saya mohon segera ditangani, pelanggan sudah marah besar",akun,urgent,negatif,email
+TKT-0490,"invoice ORD-1590 nominalnya Rp 50.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,whatsapp
+TKT-0491,saldo kasir tidak cocok Rp 150.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,whatsapp
+TKT-0492,saya usul ada pengingat otomatis kalau stok sabun menipis,fitur,rendah,netral,telepon
+TKT-0493,"kurir bilang alamat tidak ditemukan padahal alamat sudah benar tolong segera, saya tidak bisa jualan hari ini",pengiriman,urgent,negatif,aplikasi
+TKT-0494,stok susu di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,aplikasi
+TKT-0495,"saya mau batalkan pesanan ORD-2904 karena pengiriman terlalu lama ini mendesak, toko saya tidak bisa beroperasi",pengiriman,urgent,negatif,email
+TKT-0496,"stok gula sudah habis, kapan ada pengingat stok menipis mohon segera ditangani, pelanggan sudah marah besar",stok,urgent,positif,email
+TKT-0497,"barang pesanan ORD-3994 datang rusak, bagaimana cara komplain",pengiriman,normal,negatif,email
+TKT-0498,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,aplikasi
+TKT-0499,saldo kasir tidak cocok Rp 500.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-0500,laporan stok biskuit tidak sesuai dengan yang saya hitung manual,stok,normal,netral,aplikasi
+TKT-0501,"mohon cek resi pesanan ORD-9613, tidak bisa dilacak",pengiriman,normal,negatif,whatsapp
+TKT-0502,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,whatsapp
+TKT-0503,saya sudah transfer Rp 150.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,aplikasi
+TKT-0504,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,telepon
+TKT-0505,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,email
+TKT-0506,tagihan ORD-4212 kok ada biaya tambahan Rp 200.000 yang tidak saya kenali,tagihan,normal,negatif,email
+TKT-0507,"pesanan ORD-3203 sudah 18 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,aplikasi
+TKT-0508,"pesanan ORD-2621 salah alamat, tolong diubah sebelum dikirim mohon segera ditangani, pelanggan sudah marah besar",pengiriman,urgent,negatif,telepon
+TKT-0509,saya usul ada pengingat otomatis kalau stok rokok menipis,fitur,rendah,netral,aplikasi
+TKT-0510,"stok kopi habis tapi di aplikasi masih 20, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,email
+TKT-0511,"mohon bantu, stok biskuit saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,email
+TKT-0512,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,aplikasi
+TKT-0513,barang susu masuk 16 tapi tidak muncul di daftar stok,stok,normal,netral,telepon
+TKT-0514,pesanan ORD-4844 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,whatsapp
+TKT-0515,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,whatsapp
+TKT-0516,pesanan ORD-3544 sudah dibayar Rp 100.000 tapi belum diproses,pengiriman,normal,negatif,telepon
+TKT-0517,stok opname sabun selisih 6 dengan catatan aplikasi,stok,normal,positif,whatsapp
+TKT-0518,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,positif,email
+TKT-0519,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,whatsapp
+TKT-0520,"pesanan ORD-3551 salah alamat, tolong diubah sebelum dikirim ini mendesak, toko saya tidak bisa beroperasi",pengiriman,urgent,negatif,aplikasi
+TKT-0521,"saya salah input stok gula, bagaimana cara memperbaikinya darurat, saya rugi besar kalau tidak cepat selesai",stok,urgent,netral,email
+TKT-0522,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 200.000",tagihan,normal,negatif,telepon
+TKT-0523,"mohon cek resi pesanan ORD-4924, tidak bisa dilacak",pengiriman,normal,negatif,aplikasi
+TKT-0524,stok garam tercatat 7 padahal gudang sudah kosong sejak kemarin,stok,normal,positif,telepon
+TKT-0525,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,whatsapp
+TKT-0526,saldo kasir tidak cocok Rp 50.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,email
+TKT-0527,"tolong cek, saya bayar Rp 200.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,telepon
+TKT-0528,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,positif,telepon
+TKT-0529,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,telepon
+TKT-0530,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 8 kali",bug_kasir,tinggi,negatif,aplikasi
+TKT-0531,saya mau tambah stok beras sebanyak 17 tapi tidak bisa disimpan,stok,normal,positif,whatsapp
+TKT-0532,apakah bisa kasir dipakai offline saat internet mati,fitur,rendah,netral,whatsapp
+TKT-0533,"mohon cek resi pesanan ORD-3539, tidak bisa dilacak",pengiriman,normal,negatif,email
+TKT-0534,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,whatsapp
+TKT-0535,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus darurat, saya rugi besar kalau tidak cepat selesai",bug_kasir,urgent,negatif,aplikasi
+TKT-0536,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,netral,email
+TKT-0537,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,email
+TKT-0538,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 100.000",tagihan,normal,negatif,whatsapp
+TKT-0539,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,positif,telepon
+TKT-0540,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,aplikasi
+TKT-0541,"kenapa tagihan saya double, sudah bayar Rp 10.000 tapi masih ditagih lagi",tagihan,normal,negatif,email
+TKT-0542,"tolong cek, saya bayar Rp 10.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,aplikasi
+TKT-0543,"minta rincian tagihan bulan ini, total Rp 10.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,whatsapp
+TKT-0544,"pesanan ORD-1955 sudah 10 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,whatsapp
+TKT-0545,stok kopi di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,positif,email
+TKT-0546,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,telepon
+TKT-0547,"mohon periksa invoice ORD-3591, totalnya Rp 150.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,telepon
+TKT-0548,"mohon bantu, stok rokok saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,email
+TKT-0549,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,telepon
+TKT-0550,"saya Bu Dewi, tagihan langganan bulan ini kok naik jadi Rp 50.000 padahal paket saya yang lama",tagihan,normal,negatif,email
+TKT-0551,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,email
+TKT-0552,"kasir error saat hitung kembalian, pelanggan komplain darurat, saya rugi besar kalau tidak cepat selesai",bug_kasir,urgent,negatif,email
+TKT-0553,saya usul ada pengingat otomatis kalau stok rokok menipis,fitur,rendah,netral,whatsapp
+TKT-0554,"saya Bu Sari, mau ganti email akun ke yang baru",akun,tinggi,negatif,telepon
+TKT-0555,kurir belum mengambil pesanan ORD-1886 dari kemarin,pengiriman,normal,negatif,aplikasi
+TKT-0556,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,telepon
+TKT-0557,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,email
+TKT-0558,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,telepon
+TKT-0559,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,telepon
+TKT-0560,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,netral,whatsapp
+TKT-0561,"saya Mbak Tini, pembayaran Rp 150.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,whatsapp
+TKT-0562,saya mau tambah stok santan sebanyak 3 tapi tidak bisa disimpan,stok,normal,positif,aplikasi
+TKT-0563,"saldo kasir tidak cocok Rp 75.000 setelah tutup toko semalam tolong segera, saya tidak bisa jualan hari ini",bug_kasir,urgent,negatif,aplikasi
+TKT-0564,saya mau batalkan pesanan ORD-9814 karena pengiriman terlalu lama,pengiriman,normal,negatif,aplikasi
+TKT-0565,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,whatsapp
+TKT-0566,saya mau tambah stok sabun sebanyak 3 tapi tidak bisa disimpan,stok,normal,netral,whatsapp
+TKT-0567,"pesanan ORD-1312 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,telepon
+TKT-0568,"struk yang keluar terpotong, hanya setengah saja ini mendesak, toko saya tidak bisa beroperasi",bug_kasir,urgent,negatif,telepon
+TKT-0569,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,email
+TKT-0570,"minta rincian tagihan bulan ini, total Rp 150.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,aplikasi
+TKT-0571,tagihan ORD-4695 kok ada biaya tambahan Rp 100.000 yang tidak saya kenali,tagihan,normal,negatif,telepon
+TKT-0572,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,netral,aplikasi
+TKT-0573,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,email
+TKT-0574,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,aplikasi
+TKT-0575,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 50.000",tagihan,normal,negatif,aplikasi
+TKT-0576,"pengiriman ORD-3489 terlambat 8 hari, pelanggan minta refund ini mendesak, toko saya tidak bisa beroperasi",pengiriman,urgent,negatif,whatsapp
+TKT-0577,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,telepon
+TKT-0578,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,email
+TKT-0579,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,email
+TKT-0580,apakah bisa kasir dipakai offline saat internet mati,fitur,rendah,netral,email
+TKT-0581,"pengiriman ORD-7457 terlambat 20 hari, pelanggan minta refund",pengiriman,normal,negatif,whatsapp
+TKT-0582,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,whatsapp
+TKT-0583,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,aplikasi
+TKT-0584,"saya salah input stok garam, bagaimana cara memperbaikinya",stok,normal,netral,telepon
+TKT-0585,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 50.000",tagihan,normal,negatif,whatsapp
+TKT-0586,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,email
+TKT-0587,saya usul ada pengingat otomatis kalau stok kopi menipis,fitur,rendah,netral,email
+TKT-0588,pesanan ORD-6491 sudah dibayar Rp 50.000 tapi belum diproses,pengiriman,normal,negatif,email
+TKT-0589,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,telepon
+TKT-0590,"saya mau tambah stok teh sebanyak 10 tapi tidak bisa disimpan darurat, saya rugi besar kalau tidak cepat selesai",stok,urgent,netral,whatsapp
+TKT-0591,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,whatsapp
+TKT-0592,"harga barang di kasir beda dengan harga di rak, pelanggan protes mohon segera ditangani, pelanggan sudah marah besar",bug_kasir,urgent,negatif,whatsapp
+TKT-0593,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 3 kali ini mendesak, toko saya tidak bisa beroperasi",bug_kasir,urgent,negatif,email
+TKT-0594,"saya mau fitur cetak label harga untuk barang mie instan mohon segera ditangani, pelanggan sudah marah besar",fitur,urgent,netral,telepon
+TKT-0595,"saya Bu Yuni, pembayaran Rp 100.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,aplikasi
+TKT-0596,stok telur tercatat 5 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,whatsapp
+TKT-0597,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,aplikasi
+TKT-0598,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,email
+TKT-0599,saya mau fitur cetak label harga untuk barang gula,fitur,rendah,positif,email
+TKT-0600,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,email
+TKT-0601,saya sudah transfer Rp 100.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,aplikasi
+TKT-0602,"kenapa tagihan saya double, sudah bayar Rp 150.000 tapi masih ditagih lagi",tagihan,normal,negatif,whatsapp
+TKT-0603,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,telepon
+TKT-0604,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,aplikasi
+TKT-0605,"akun cabang saya tidak bisa akses laporan penjualan ini mendesak, toko saya tidak bisa beroperasi",akun,urgent,negatif,aplikasi
+TKT-0606,"minta rincian tagihan bulan ini, total Rp 200.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,aplikasi
+TKT-0607,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,positif,telepon
+TKT-0608,stok opname sabun selisih 13 dengan catatan aplikasi,stok,normal,netral,whatsapp
+TKT-0609,pesanan ORD-4116 sudah dibayar Rp 50.000 tapi belum diproses,pengiriman,normal,negatif,aplikasi
+TKT-0610,saya mau tambah stok teh sebanyak 16 tapi tidak bisa disimpan,stok,normal,netral,whatsapp
+TKT-0611,"tagihan ORD-8649 kok ada biaya tambahan Rp 150.000 yang tidak saya kenali mohon segera ditangani, pelanggan sudah marah besar",tagihan,urgent,negatif,whatsapp
+TKT-0612,"saya Bu Ratna, mau ganti email akun ke yang baru",akun,tinggi,negatif,aplikasi
+TKT-0613,"kurir belum mengambil pesanan ORD-5483 dari kemarin tolong segera, saya tidak bisa jualan hari ini",pengiriman,urgent,negatif,email
+TKT-0614,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,email
+TKT-0615,"tagihan ORD-1831 kok ada biaya tambahan Rp 500.000 yang tidak saya kenali tolong segera, saya tidak bisa jualan hari ini",tagihan,urgent,negatif,whatsapp
+TKT-0616,"pesanan ORD-3932 sudah 20 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,telepon
+TKT-0617,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,telepon
+TKT-0618,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,telepon
+TKT-0619,"mohon cek resi pesanan ORD-6954, tidak bisa dilacak",pengiriman,normal,negatif,aplikasi
+TKT-0620,"saya salah input stok gula, bagaimana cara memperbaikinya",stok,normal,netral,email
+TKT-0621,"mohon bantu, stok teh saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,aplikasi
+TKT-0622,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,telepon
+TKT-0623,kurir belum mengambil pesanan ORD-8132 dari kemarin,pengiriman,normal,negatif,email
+TKT-0624,saldo kasir tidak cocok Rp 25.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-0625,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,whatsapp
+TKT-0626,saya sudah transfer Rp 50.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,telepon
+TKT-0627,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,aplikasi
+TKT-0628,"barang pesanan ORD-3089 datang rusak, bagaimana cara komplain tolong segera, saya tidak bisa jualan hari ini",pengiriman,urgent,negatif,whatsapp
+TKT-0629,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,aplikasi
+TKT-0630,usulan: tombol cepat untuk barang kecap yang sering terjual,fitur,rendah,netral,email
+TKT-0631,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,whatsapp
+TKT-0632,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,netral,telepon
+TKT-0633,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,netral,aplikasi
+TKT-0634,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,aplikasi
+TKT-0635,"saya Mas Andi, tagihan langganan bulan ini kok naik jadi Rp 150.000 padahal paket saya yang lama",tagihan,normal,negatif,whatsapp
+TKT-0636,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,whatsapp
+TKT-0637,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,telepon
+TKT-0638,"akun cabang saya tidak bisa akses laporan penjualan mohon segera ditangani, pelanggan sudah marah besar",akun,urgent,negatif,aplikasi
+TKT-0639,"tolong cek, saya bayar Rp 10.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,whatsapp
+TKT-0640,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,aplikasi
+TKT-0641,"kenapa tagihan saya double, sudah bayar Rp 50.000 tapi masih ditagih lagi",tagihan,normal,negatif,aplikasi
+TKT-0642,apakah bisa kasir dipakai offline saat internet mati,fitur,rendah,netral,email
+TKT-0643,"pengiriman ORD-3740 terlambat 8 hari, pelanggan minta refund",pengiriman,normal,negatif,aplikasi
+TKT-0644,tagihan ORD-8602 kok ada biaya tambahan Rp 50.000 yang tidak saya kenali,tagihan,normal,negatif,telepon
+TKT-0645,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,whatsapp
+TKT-0646,"saya salah input stok rokok, bagaimana cara memperbaikinya",stok,normal,netral,telepon
+TKT-0647,"saya Pak Agus, mau ganti email akun ke yang baru",akun,tinggi,negatif,telepon
+TKT-0648,"mohon cek resi pesanan ORD-3947, tidak bisa dilacak",pengiriman,normal,negatif,whatsapp
+TKT-0649,"saya Mbak Tini, tagihan langganan bulan ini kok naik jadi Rp 25.000 padahal paket saya yang lama",tagihan,normal,negatif,aplikasi
+TKT-0650,stok opname gula selisih 8 dengan catatan aplikasi,stok,normal,netral,whatsapp
+TKT-0651,"invoice ORD-2816 nominalnya Rp 50.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,telepon
+TKT-0652,saya usul ada pengingat otomatis kalau stok santan menipis,fitur,rendah,netral,aplikasi
+TKT-0653,"saya Mbak Tini, pembayaran Rp 10.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,whatsapp
+TKT-0654,"mohon cek resi pesanan ORD-9061, tidak bisa dilacak",pengiriman,normal,negatif,telepon
+TKT-0655,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan tolong segera, saya tidak bisa jualan hari ini",bug_kasir,urgent,negatif,aplikasi
+TKT-0656,"pesanan ORD-1619 sudah 14 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,aplikasi
+TKT-0657,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,whatsapp
+TKT-0658,akun saya terkunci setelah salah password 20 kali,akun,tinggi,negatif,aplikasi
+TKT-0659,barang beras masuk 19 tapi tidak muncul di daftar stok,stok,normal,netral,telepon
+TKT-0660,stok opname beras selisih 11 dengan catatan aplikasi,stok,normal,netral,aplikasi
+TKT-0661,kurir belum mengambil pesanan ORD-3292 dari kemarin,pengiriman,normal,negatif,email
+TKT-0662,"pengiriman ORD-9748 terlambat 16 hari, pelanggan minta refund",pengiriman,normal,negatif,whatsapp
+TKT-0663,"minta rincian tagihan bulan ini, total Rp 10.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,telepon
+TKT-0664,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,positif,whatsapp
+TKT-0665,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,email
+TKT-0666,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,telepon
+TKT-0667,"stok kopi sudah habis, kapan ada pengingat stok menipis",stok,normal,netral,aplikasi
+TKT-0668,"kenapa tagihan saya double, sudah bayar Rp 200.000 tapi masih ditagih lagi",tagihan,normal,negatif,telepon
+TKT-0669,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan darurat, saya rugi besar kalau tidak cepat selesai",bug_kasir,urgent,negatif,whatsapp
+TKT-0670,"saya Mbak Rina, tagihan langganan bulan ini kok naik jadi Rp 100.000 padahal paket saya yang lama",tagihan,normal,negatif,email
+TKT-0671,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,whatsapp
+TKT-0672,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,email
+TKT-0673,saldo kasir tidak cocok Rp 150.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,email
+TKT-0674,"stok kopi habis tapi di aplikasi masih 17, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,whatsapp
+TKT-0675,"minta rincian tagihan bulan ini, total Rp 200.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,telepon
+TKT-0676,"kenapa tagihan saya double, sudah bayar Rp 50.000 tapi masih ditagih lagi",tagihan,normal,negatif,whatsapp
+TKT-0677,saya sudah transfer Rp 150.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,aplikasi
+TKT-0678,saldo kasir tidak cocok Rp 25.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-0679,saldo kasir tidak cocok Rp 10.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-0680,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,email
+TKT-0681,saya mau tambah stok beras sebanyak 5 tapi tidak bisa disimpan,stok,normal,netral,email
+TKT-0682,stok opname mie instan selisih 4 dengan catatan aplikasi,stok,normal,netral,email
+TKT-0683,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,telepon
+TKT-0684,"akun saya terkunci setelah salah password 3 kali darurat, saya rugi besar kalau tidak cepat selesai",akun,urgent,negatif,whatsapp
+TKT-0685,pesanan ORD-8412 sudah dibayar Rp 25.000 tapi belum diproses,pengiriman,normal,negatif,whatsapp
+TKT-0686,usulan: tombol cepat untuk barang teh yang sering terjual,fitur,rendah,positif,telepon
+TKT-0687,saya mau fitur cetak label harga untuk barang santan,fitur,rendah,netral,telepon
+TKT-0688,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,aplikasi
+TKT-0689,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,whatsapp
+TKT-0690,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,telepon
+TKT-0691,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,email
+TKT-0692,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,aplikasi
+TKT-0693,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,whatsapp
+TKT-0694,pesanan ORD-7031 sudah dibayar Rp 500.000 tapi belum diproses,pengiriman,normal,negatif,telepon
+TKT-0695,"kenapa tagihan saya double, sudah bayar Rp 100.000 tapi masih ditagih lagi",tagihan,normal,negatif,whatsapp
+TKT-0696,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,netral,email
+TKT-0697,"barang pesanan ORD-5776 datang rusak, bagaimana cara komplain ini mendesak, toko saya tidak bisa beroperasi",pengiriman,urgent,negatif,aplikasi
+TKT-0698,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,aplikasi
+TKT-0699,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,aplikasi
+TKT-0700,"mohon periksa invoice ORD-3725, totalnya Rp 500.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,aplikasi
+TKT-0701,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang mohon segera ditangani, pelanggan sudah marah besar",bug_kasir,urgent,negatif,email
+TKT-0702,"pesanan ORD-1568 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,email
+TKT-0703,"saya salah input stok mie instan, bagaimana cara memperbaikinya",stok,normal,netral,email
+TKT-0704,"barang pesanan ORD-5842 datang rusak, bagaimana cara komplain",pengiriman,normal,negatif,email
+TKT-0705,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,whatsapp
+TKT-0706,"stok tepung terigu habis tapi di aplikasi masih 4, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,email
+TKT-0707,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,telepon
+TKT-0708,saya usul ada pengingat otomatis kalau stok kecap menipis,fitur,rendah,netral,whatsapp
+TKT-0709,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,aplikasi
+TKT-0710,"saya salah input stok minyak goreng, bagaimana cara memperbaikinya",stok,normal,netral,telepon
+TKT-0711,usulan: tombol cepat untuk barang minyak goreng yang sering terjual,fitur,rendah,netral,aplikasi
+TKT-0712,"invoice ORD-7708 nominalnya Rp 10.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,telepon
+TKT-0713,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,positif,aplikasi
+TKT-0714,"saya Pak Slamet, mau ganti email akun ke yang baru",akun,tinggi,negatif,aplikasi
+TKT-0715,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,whatsapp
+TKT-0716,tagihan ORD-8872 kok ada biaya tambahan Rp 150.000 yang tidak saya kenali,tagihan,normal,negatif,aplikasi
+TKT-0717,"apakah ada rencana fitur loyalty poin untuk pelanggan mohon segera ditangani, pelanggan sudah marah besar",fitur,urgent,positif,whatsapp
+TKT-0718,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,telepon
+TKT-0719,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,email
+TKT-0720,"invoice ORD-5932 nominalnya Rp 150.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,aplikasi
+TKT-0721,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 50.000",tagihan,normal,negatif,aplikasi
+TKT-0722,"pengiriman ORD-4569 terlambat 6 hari, pelanggan minta refund",pengiriman,normal,negatif,email
+TKT-0723,"saya tidak bisa tambah karyawan ke akun toko saya ini mendesak, toko saya tidak bisa beroperasi",akun,urgent,negatif,whatsapp
+TKT-0724,"barang pesanan ORD-8240 datang rusak, bagaimana cara komplain",pengiriman,normal,negatif,aplikasi
+TKT-0725,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,aplikasi
+TKT-0726,"barcode tidak bisa di-scan, harus ketik manual semua barang darurat, saya rugi besar kalau tidak cepat selesai",bug_kasir,urgent,negatif,telepon
+TKT-0727,saya sudah transfer Rp 10.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,whatsapp
+TKT-0728,tagihan ORD-3028 kok ada biaya tambahan Rp 25.000 yang tidak saya kenali,tagihan,normal,negatif,email
+TKT-0729,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,email
+TKT-0730,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,email
+TKT-0731,saya mau tambah stok gula sebanyak 18 tapi tidak bisa disimpan,stok,normal,netral,email
+TKT-0732,kurir belum mengambil pesanan ORD-7948 dari kemarin,pengiriman,normal,negatif,telepon
+TKT-0733,"minta rincian tagihan bulan ini, total Rp 25.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,aplikasi
+TKT-0734,"saya mau fitur cetak label harga untuk barang beras mohon segera ditangani, pelanggan sudah marah besar",fitur,urgent,netral,aplikasi
+TKT-0735,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,telepon
+TKT-0736,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,whatsapp
+TKT-0737,"mohon periksa invoice ORD-3764, totalnya Rp 25.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,email
+TKT-0738,stok opname kecap selisih 15 dengan catatan aplikasi,stok,normal,netral,aplikasi
+TKT-0739,usulan: tombol cepat untuk barang biskuit yang sering terjual,fitur,rendah,netral,whatsapp
+TKT-0740,"tagihan ORD-3205 kok ada biaya tambahan Rp 75.000 yang tidak saya kenali tolong segera, saya tidak bisa jualan hari ini",tagihan,urgent,negatif,whatsapp
+TKT-0741,"pesanan ORD-3502 sudah 11 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,whatsapp
+TKT-0742,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 75.000",tagihan,normal,negatif,aplikasi
+TKT-0743,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,aplikasi
+TKT-0744,saya mau batalkan pesanan ORD-3897 karena pengiriman terlalu lama,pengiriman,normal,negatif,aplikasi
+TKT-0745,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,positif,telepon
+TKT-0746,"saya mau ekspor laporan ke Excel, apakah sudah bisa mohon segera ditangani, pelanggan sudah marah besar",fitur,urgent,netral,telepon
+TKT-0747,"akun cabang saya tidak bisa akses laporan penjualan mohon segera ditangani, pelanggan sudah marah besar",akun,urgent,negatif,aplikasi
+TKT-0748,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,netral,aplikasi
+TKT-0749,saya sudah transfer Rp 100.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,whatsapp
+TKT-0750,saya mau tambah stok rokok sebanyak 15 tapi tidak bisa disimpan,stok,normal,netral,aplikasi
+TKT-0751,"tolong cek, saya bayar Rp 150.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,whatsapp
+TKT-0752,kurir belum mengambil pesanan ORD-9138 dari kemarin,pengiriman,normal,negatif,aplikasi
+TKT-0753,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,whatsapp
+TKT-0754,akun saya terkunci setelah salah password 20 kali,akun,tinggi,negatif,email
+TKT-0755,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,telepon
+TKT-0756,"mohon cek resi pesanan ORD-9268, tidak bisa dilacak",pengiriman,normal,negatif,aplikasi
+TKT-0757,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,email
+TKT-0758,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,whatsapp
+TKT-0759,akun saya terkunci setelah salah password 6 kali,akun,tinggi,negatif,aplikasi
+TKT-0760,"pengiriman ORD-7757 terlambat 10 hari, pelanggan minta refund",pengiriman,normal,negatif,email
+TKT-0761,laporan stok kecap tidak sesuai dengan yang saya hitung manual,stok,normal,positif,aplikasi
+TKT-0762,saya mau batalkan pesanan ORD-1606 karena pengiriman terlalu lama,pengiriman,normal,negatif,email
+TKT-0763,"tagihan ORD-8960 kok ada biaya tambahan Rp 10.000 yang tidak saya kenali tolong segera, saya tidak bisa jualan hari ini",tagihan,urgent,negatif,aplikasi
+TKT-0764,"saya Pak Budi, mau ganti email akun ke yang baru",akun,tinggi,negatif,email
+TKT-0765,saldo kasir tidak cocok Rp 100.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,whatsapp
+TKT-0766,"mohon bantu, stok kecap saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,positif,aplikasi
+TKT-0767,"pengiriman ORD-9740 terlambat 13 hari, pelanggan minta refund",pengiriman,normal,negatif,whatsapp
+TKT-0768,stok biskuit tercatat 6 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,aplikasi
+TKT-0769,"invoice ORD-5144 nominalnya Rp 75.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,aplikasi
+TKT-0770,saya usul ada pengingat otomatis kalau stok tepung terigu menipis,fitur,rendah,netral,aplikasi
+TKT-0771,stok sabun di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,telepon
+TKT-0772,tagihan ORD-7765 kok ada biaya tambahan Rp 500.000 yang tidak saya kenali,tagihan,normal,negatif,whatsapp
+TKT-0773,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,telepon
+TKT-0774,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,netral,aplikasi
+TKT-0775,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,telepon
+TKT-0776,"saya salah input stok teh, bagaimana cara memperbaikinya",stok,normal,netral,email
+TKT-0777,"saya Pak Agus, pembayaran Rp 200.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,whatsapp
+TKT-0778,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,email
+TKT-0779,"saya Mas Andi, pembayaran Rp 100.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,email
+TKT-0780,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,email
+TKT-0781,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,email
+TKT-0782,stok opname mie instan selisih 2 dengan catatan aplikasi,stok,normal,netral,telepon
+TKT-0783,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,aplikasi
+TKT-0784,"usulan: tombol cepat untuk barang telur yang sering terjual tolong segera, saya tidak bisa jualan hari ini",fitur,urgent,positif,email
+TKT-0785,"barang pesanan ORD-5155 datang rusak, bagaimana cara komplain",pengiriman,normal,negatif,aplikasi
+TKT-0786,"barang pesanan ORD-5264 datang rusak, bagaimana cara komplain",pengiriman,normal,negatif,aplikasi
+TKT-0787,"pesanan ORD-3323 statusnya sudah terkirim tapi barang belum diterima tolong segera, saya tidak bisa jualan hari ini",pengiriman,urgent,negatif,email
+TKT-0788,"pesanan ORD-5635 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,aplikasi
+TKT-0789,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,telepon
+TKT-0790,saya sudah transfer Rp 75.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,email
+TKT-0791,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,telepon
+TKT-0792,saya mau batalkan pesanan ORD-6727 karena pengiriman terlalu lama,pengiriman,normal,negatif,aplikasi
+TKT-0793,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,email
+TKT-0794,kurir belum mengambil pesanan ORD-6384 dari kemarin,pengiriman,normal,negatif,whatsapp
+TKT-0795,"barang pesanan ORD-3519 datang rusak, bagaimana cara komplain darurat, saya rugi besar kalau tidak cepat selesai",pengiriman,urgent,negatif,telepon
+TKT-0796,saya mau fitur cetak label harga untuk barang gula,fitur,rendah,netral,email
+TKT-0797,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 4 kali",bug_kasir,tinggi,negatif,telepon
+TKT-0798,"saya Bu Dewi, pembayaran Rp 75.000 sudah berhasil tapi akun masih terkunci ini mendesak, toko saya tidak bisa beroperasi",tagihan,urgent,negatif,email
+TKT-0799,"pengiriman ORD-5891 terlambat 17 hari, pelanggan minta refund",pengiriman,normal,negatif,aplikasi
+TKT-0800,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,netral,telepon
+TKT-0801,"pesanan ORD-7922 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,telepon
+TKT-0802,usulan: tombol cepat untuk barang beras yang sering terjual,fitur,rendah,netral,telepon
+TKT-0803,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,telepon
+TKT-0804,saya mau tambah stok sabun sebanyak 15 tapi tidak bisa disimpan,stok,normal,positif,whatsapp
+TKT-0805,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 200.000",tagihan,normal,negatif,aplikasi
+TKT-0806,barang minyak goreng masuk 16 tapi tidak muncul di daftar stok,stok,normal,positif,telepon
+TKT-0807,"kenapa tagihan saya double, sudah bayar Rp 150.000 tapi masih ditagih lagi",tagihan,normal,negatif,aplikasi
+TKT-0808,saya mau tambah stok mie instan sebanyak 5 tapi tidak bisa disimpan,stok,normal,positif,telepon
+TKT-0809,"saya Mbak Rina, tagihan langganan bulan ini kok naik jadi Rp 500.000 padahal paket saya yang lama",tagihan,normal,negatif,aplikasi
+TKT-0810,usulan: tombol cepat untuk barang minyak goreng yang sering terjual,fitur,rendah,netral,email
+TKT-0811,saya sudah transfer Rp 75.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,aplikasi
+TKT-0812,pesanan ORD-2908 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,telepon
+TKT-0813,saya mau batalkan pesanan ORD-4298 karena pengiriman terlalu lama,pengiriman,normal,negatif,telepon
+TKT-0814,"minta rincian tagihan bulan ini, total Rp 200.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,aplikasi
+TKT-0815,"tolong cek, saya bayar Rp 500.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,telepon
+TKT-0816,"akun cabang saya tidak bisa akses laporan penjualan mohon segera ditangani, pelanggan sudah marah besar",akun,urgent,negatif,telepon
+TKT-0817,usulan: tombol cepat untuk barang mie instan yang sering terjual,fitur,rendah,positif,email
+TKT-0818,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,aplikasi
+TKT-0819,pesanan ORD-2412 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,email
+TKT-0820,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,whatsapp
+TKT-0821,"minta rincian tagihan bulan ini, total Rp 50.000 terasa lebih besar dari biasanya tolong segera, saya tidak bisa jualan hari ini",tagihan,urgent,negatif,aplikasi
+TKT-0822,kurir belum mengambil pesanan ORD-4671 dari kemarin,pengiriman,normal,negatif,aplikasi
+TKT-0823,"stok susu habis tapi di aplikasi masih 5, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,telepon
+TKT-0824,kurir belum mengambil pesanan ORD-9311 dari kemarin,pengiriman,normal,negatif,whatsapp
+TKT-0825,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,whatsapp
+TKT-0826,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,whatsapp
+TKT-0827,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,telepon
+TKT-0828,stok opname garam selisih 15 dengan catatan aplikasi,stok,normal,netral,telepon
+TKT-0829,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,whatsapp
+TKT-0830,"mohon bantu, stok mie instan saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,email
+TKT-0831,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,aplikasi
+TKT-0832,"stok teh habis tapi di aplikasi masih 8, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,telepon
+TKT-0833,"bisakah ada mode gelap untuk aplikasi kasir malam hari mohon segera ditangani, pelanggan sudah marah besar",fitur,urgent,netral,email
+TKT-0834,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,aplikasi
+TKT-0835,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,netral,whatsapp
+TKT-0836,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,netral,telepon
+TKT-0837,laporan stok gula tidak sesuai dengan yang saya hitung manual,stok,normal,netral,email
+TKT-0838,"barang teh masuk 9 tapi tidak muncul di daftar stok ini mendesak, toko saya tidak bisa beroperasi",stok,urgent,netral,aplikasi
+TKT-0839,"kurir belum mengambil pesanan ORD-2342 dari kemarin ini mendesak, toko saya tidak bisa beroperasi",pengiriman,urgent,negatif,telepon
+TKT-0840,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,telepon
+TKT-0841,usulan: tombol cepat untuk barang biskuit yang sering terjual,fitur,rendah,netral,telepon
+TKT-0842,"harga barang di kasir beda dengan harga di rak, pelanggan protes ini mendesak, toko saya tidak bisa beroperasi",bug_kasir,urgent,negatif,aplikasi
+TKT-0843,"invoice ORD-7055 nominalnya Rp 25.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,email
+TKT-0844,"minta rincian tagihan bulan ini, total Rp 100.000 terasa lebih besar dari biasanya ini mendesak, toko saya tidak bisa beroperasi",tagihan,urgent,negatif,email
+TKT-0845,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,telepon
+TKT-0846,"kenapa tagihan saya double, sudah bayar Rp 25.000 tapi masih ditagih lagi",tagihan,normal,negatif,aplikasi
+TKT-0847,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,telepon
+TKT-0848,saya mau batalkan pesanan ORD-7711 karena pengiriman terlalu lama,pengiriman,normal,negatif,telepon
+TKT-0849,stok santan tercatat 7 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,aplikasi
+TKT-0850,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,email
+TKT-0851,pesanan ORD-1310 sudah dibayar Rp 50.000 tapi belum diproses,pengiriman,normal,negatif,email
+TKT-0852,"tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk tolong segera, saya tidak bisa jualan hari ini",fitur,urgent,netral,email
+TKT-0853,"pesanan ORD-5213 sudah 4 hari belum sampai, pelanggan sudah menunggu tolong segera, saya tidak bisa jualan hari ini",pengiriman,urgent,negatif,email
+TKT-0854,saya mau tambah stok susu sebanyak 11 tapi tidak bisa disimpan,stok,normal,netral,whatsapp
+TKT-0855,"akun cabang saya tidak bisa akses laporan penjualan ini mendesak, toko saya tidak bisa beroperasi",akun,urgent,negatif,telepon
+TKT-0856,barang kopi masuk 9 tapi tidak muncul di daftar stok,stok,normal,netral,telepon
+TKT-0857,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,telepon
+TKT-0858,"tolong cek, saya bayar Rp 75.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,whatsapp
+TKT-0859,"harga barang di kasir beda dengan harga di rak, pelanggan protes ini mendesak, toko saya tidak bisa beroperasi",bug_kasir,urgent,negatif,email
+TKT-0860,"stok tepung terigu tercatat 3 padahal gudang sudah kosong sejak kemarin darurat, saya rugi besar kalau tidak cepat selesai",stok,urgent,netral,aplikasi
+TKT-0861,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,netral,aplikasi
+TKT-0862,apakah bisa kasir dipakai offline saat internet mati,fitur,rendah,netral,telepon
+TKT-0863,saya usul ada pengingat otomatis kalau stok susu menipis,fitur,rendah,netral,aplikasi
+TKT-0864,saya mau fitur cetak label harga untuk barang santan,fitur,rendah,netral,aplikasi
+TKT-0865,"mohon periksa invoice ORD-1070, totalnya Rp 500.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,telepon
+TKT-0866,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,telepon
+TKT-0867,saya usul ada pengingat otomatis kalau stok kecap menipis,fitur,rendah,netral,whatsapp
+TKT-0868,"tolong cek, saya bayar Rp 500.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,aplikasi
+TKT-0869,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,whatsapp
+TKT-0870,"saya salah input stok telur, bagaimana cara memperbaikinya mohon segera ditangani, pelanggan sudah marah besar",stok,urgent,netral,telepon
+TKT-0871,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,email
+TKT-0872,"saya Mas Joko, mau ganti email akun ke yang baru",akun,tinggi,negatif,whatsapp
+TKT-0873,"stok susu sudah habis, kapan ada pengingat stok menipis",stok,normal,netral,whatsapp
+TKT-0874,apakah bisa kasir dipakai offline saat internet mati,fitur,rendah,netral,aplikasi
+TKT-0875,"invoice ORD-2219 nominalnya Rp 200.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,aplikasi
+TKT-0876,stok kopi di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,aplikasi
+TKT-0877,stok opname biskuit selisih 3 dengan catatan aplikasi,stok,normal,netral,email
+TKT-0878,"invoice ORD-8314 nominalnya Rp 25.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,whatsapp
+TKT-0879,"saya Pak Agus, pembayaran Rp 50.000 sudah berhasil tapi akun masih terkunci darurat, saya rugi besar kalau tidak cepat selesai",tagihan,urgent,negatif,whatsapp
+TKT-0880,"saya Bu Yuni, tagihan langganan bulan ini kok naik jadi Rp 100.000 padahal paket saya yang lama darurat, saya rugi besar kalau tidak cepat selesai",tagihan,urgent,negatif,email
+TKT-0881,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,whatsapp
+TKT-0882,"stok rokok habis tapi di aplikasi masih 5, jadi saya jual ke pelanggan ternyata kosong tolong segera, saya tidak bisa jualan hari ini",stok,urgent,netral,email
+TKT-0883,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,telepon
+TKT-0884,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,aplikasi
+TKT-0885,laporan stok teh tidak sesuai dengan yang saya hitung manual,stok,normal,netral,whatsapp
+TKT-0886,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,whatsapp
+TKT-0887,"barang pesanan ORD-2120 datang rusak, bagaimana cara komplain",pengiriman,normal,negatif,telepon
+TKT-0888,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,positif,whatsapp
+TKT-0889,"mohon cek resi pesanan ORD-8643, tidak bisa dilacak",pengiriman,normal,negatif,aplikasi
+TKT-0890,"usulan: tombol cepat untuk barang kecap yang sering terjual mohon segera ditangani, pelanggan sudah marah besar",fitur,urgent,positif,whatsapp
+TKT-0891,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,aplikasi
+TKT-0892,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,email
+TKT-0893,stok teh di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,email
+TKT-0894,"mohon bantu, stok mie instan saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,email
+TKT-0895,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,email
+TKT-0896,"saya Mbak Rina, mau ganti email akun ke yang baru",akun,tinggi,negatif,telepon
+TKT-0897,saldo kasir tidak cocok Rp 50.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,aplikasi
+TKT-0898,pesanan ORD-7125 sudah dibayar Rp 150.000 tapi belum diproses,pengiriman,normal,negatif,telepon
+TKT-0899,"pesanan ORD-4394 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,telepon
+TKT-0900,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,aplikasi
+TKT-0901,stok teh tercatat 16 padahal gudang sudah kosong sejak kemarin,stok,normal,positif,whatsapp
+TKT-0902,pesanan ORD-8391 sudah dibayar Rp 200.000 tapi belum diproses,pengiriman,normal,negatif,aplikasi
+TKT-0903,"barang pesanan ORD-3942 datang rusak, bagaimana cara komplain",pengiriman,normal,negatif,whatsapp
+TKT-0904,"stok minyak goreng di aplikasi tidak berkurang setelah penjualan kemarin mohon segera ditangani, pelanggan sudah marah besar",stok,urgent,positif,email
+TKT-0905,stok opname rokok selisih 10 dengan catatan aplikasi,stok,normal,netral,email
+TKT-0906,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,telepon
+TKT-0907,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,email
+TKT-0908,"mohon cek resi pesanan ORD-6581, tidak bisa dilacak",pengiriman,normal,negatif,email
+TKT-0909,"pengiriman ORD-1493 terlambat 13 hari, pelanggan minta refund",pengiriman,normal,negatif,email
+TKT-0910,"stok air mineral habis tapi di aplikasi masih 15, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,aplikasi
+TKT-0911,laporan stok beras tidak sesuai dengan yang saya hitung manual,stok,normal,netral,telepon
+TKT-0912,"mohon cek resi pesanan ORD-4085, tidak bisa dilacak darurat, saya rugi besar kalau tidak cepat selesai",pengiriman,urgent,negatif,aplikasi
+TKT-0913,"mohon periksa invoice ORD-9005, totalnya Rp 10.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,whatsapp
+TKT-0914,"pesanan ORD-9591 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,aplikasi
+TKT-0915,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,email
+TKT-0916,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,aplikasi
+TKT-0917,saya mau batalkan pesanan ORD-9232 karena pengiriman terlalu lama,pengiriman,normal,negatif,whatsapp
+TKT-0918,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,telepon
+TKT-0919,saya mau batalkan pesanan ORD-5717 karena pengiriman terlalu lama,pengiriman,normal,negatif,aplikasi
+TKT-0920,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,email
+TKT-0921,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,netral,aplikasi
+TKT-0922,saya usul ada pengingat otomatis kalau stok telur menipis,fitur,rendah,netral,whatsapp
+TKT-0923,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,telepon
+TKT-0924,"kenapa tagihan saya double, sudah bayar Rp 200.000 tapi masih ditagih lagi",tagihan,normal,negatif,telepon
+TKT-0925,"saya Bu Dewi, tagihan langganan bulan ini kok naik jadi Rp 50.000 padahal paket saya yang lama",tagihan,normal,negatif,whatsapp
+TKT-0926,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 500.000",tagihan,normal,negatif,email
+TKT-0927,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 5 kali",bug_kasir,tinggi,negatif,telepon
+TKT-0928,saldo kasir tidak cocok Rp 100.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,email
+TKT-0929,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,netral,whatsapp
+TKT-0930,"pesanan ORD-1797 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,email
+TKT-0931,stok opname minyak goreng selisih 2 dengan catatan aplikasi,stok,normal,netral,email
+TKT-0932,saya usul ada pengingat otomatis kalau stok kopi menipis,fitur,rendah,positif,aplikasi
+TKT-0933,stok telur tercatat 14 padahal gudang sudah kosong sejak kemarin,stok,normal,positif,email
+TKT-0934,"minta rincian tagihan bulan ini, total Rp 10.000 terasa lebih besar dari biasanya ini mendesak, toko saya tidak bisa beroperasi",tagihan,urgent,negatif,telepon
+TKT-0935,saldo kasir tidak cocok Rp 150.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-0936,laporan stok kopi tidak sesuai dengan yang saya hitung manual,stok,normal,netral,telepon
+TKT-0937,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,netral,telepon
+TKT-0938,pesanan ORD-4811 sudah dibayar Rp 10.000 tapi belum diproses,pengiriman,normal,negatif,whatsapp
+TKT-0939,stok opname garam selisih 3 dengan catatan aplikasi,stok,normal,netral,email
+TKT-0940,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,aplikasi
+TKT-0941,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,netral,email
+TKT-0942,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,telepon
+TKT-0943,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,positif,email
+TKT-0944,saldo kasir tidak cocok Rp 75.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-0945,saya mau tambah stok telur sebanyak 7 tapi tidak bisa disimpan,stok,normal,netral,telepon
+TKT-0946,apakah bisa kasir dipakai offline saat internet mati,fitur,rendah,netral,telepon
+TKT-0947,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,telepon
+TKT-0948,tagihan ORD-5215 kok ada biaya tambahan Rp 50.000 yang tidak saya kenali,tagihan,normal,negatif,telepon
+TKT-0949,"stok biskuit sudah habis, kapan ada pengingat stok menipis",stok,normal,positif,email
+TKT-0950,"saya Bu Yuni, tagihan langganan bulan ini kok naik jadi Rp 500.000 padahal paket saya yang lama",tagihan,normal,negatif,aplikasi
+TKT-0951,saya mau batalkan pesanan ORD-1636 karena pengiriman terlalu lama,pengiriman,normal,negatif,email
+TKT-0952,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,telepon
+TKT-0953,apakah bisa kasir dipakai offline saat internet mati,fitur,rendah,netral,aplikasi
+TKT-0954,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,email
+TKT-0955,"kenapa tagihan saya double, sudah bayar Rp 200.000 tapi masih ditagih lagi",tagihan,normal,negatif,telepon
+TKT-0956,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,whatsapp
+TKT-0957,"invoice ORD-4432 nominalnya Rp 100.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,whatsapp
+TKT-0958,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,aplikasi
+TKT-0959,usulan: tombol cepat untuk barang mie instan yang sering terjual,fitur,rendah,positif,whatsapp
+TKT-0960,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,email
+TKT-0961,"stok kopi sudah habis, kapan ada pengingat stok menipis tolong segera, saya tidak bisa jualan hari ini",stok,urgent,netral,aplikasi
+TKT-0962,"invoice ORD-2651 nominalnya Rp 500.000, padahal promo bulan lalu katanya gratis tolong segera, saya tidak bisa jualan hari ini",tagihan,urgent,negatif,whatsapp
+TKT-0963,saya sudah transfer Rp 200.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,telepon
+TKT-0964,laporan stok rokok tidak sesuai dengan yang saya hitung manual,stok,normal,netral,telepon
+TKT-0965,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,telepon
+TKT-0966,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,netral,telepon
+TKT-0967,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,whatsapp
+TKT-0968,bisakah ada mode gelap untuk aplikasi kasir malam hari,fitur,rendah,netral,aplikasi
+TKT-0969,saya mau batalkan pesanan ORD-5814 karena pengiriman terlalu lama,pengiriman,normal,negatif,whatsapp
+TKT-0970,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,telepon
+TKT-0971,"saya mau ekspor laporan ke Excel, apakah sudah bisa tolong segera, saya tidak bisa jualan hari ini",fitur,urgent,positif,aplikasi
+TKT-0972,"pesanan ORD-3016 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,telepon
+TKT-0973,"minta rincian tagihan bulan ini, total Rp 150.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,telepon
+TKT-0974,"barcode tidak bisa di-scan, harus ketik manual semua barang ini mendesak, toko saya tidak bisa beroperasi",bug_kasir,urgent,negatif,whatsapp
+TKT-0975,"akun cabang saya tidak bisa akses laporan penjualan ini mendesak, toko saya tidak bisa beroperasi",akun,urgent,negatif,telepon
+TKT-0976,"barang pesanan ORD-2746 datang rusak, bagaimana cara komplain darurat, saya rugi besar kalau tidak cepat selesai",pengiriman,urgent,negatif,aplikasi
+TKT-0977,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,whatsapp
+TKT-0978,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,telepon
+TKT-0979,"minta rincian tagihan bulan ini, total Rp 75.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,telepon
+TKT-0980,saya mau tambah stok kecap sebanyak 17 tapi tidak bisa disimpan,stok,normal,netral,telepon
+TKT-0981,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 100.000",tagihan,normal,negatif,email
+TKT-0982,laporan stok sabun tidak sesuai dengan yang saya hitung manual,stok,normal,netral,aplikasi
+TKT-0983,"barcode tidak bisa di-scan, harus ketik manual semua barang ini mendesak, toko saya tidak bisa beroperasi",bug_kasir,urgent,negatif,telepon
+TKT-0984,pesanan ORD-8763 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,whatsapp
+TKT-0985,"akun cabang saya tidak bisa akses laporan penjualan ini mendesak, toko saya tidak bisa beroperasi",akun,urgent,negatif,telepon
+TKT-0986,"pesanan ORD-2468 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,telepon
+TKT-0987,"saya salah input stok gula, bagaimana cara memperbaikinya",stok,normal,netral,email
+TKT-0988,"invoice ORD-2549 nominalnya Rp 100.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,telepon
+TKT-0989,usulan: tombol cepat untuk barang teh yang sering terjual,fitur,rendah,netral,email
+TKT-0990,"pesanan ORD-9501 sudah 20 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,whatsapp
+TKT-0991,saldo kasir tidak cocok Rp 10.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,email
+TKT-0992,"akun saya terkunci setelah salah password 3 kali tolong segera, saya tidak bisa jualan hari ini",akun,urgent,negatif,aplikasi
+TKT-0993,"stok garam tercatat 11 padahal gudang sudah kosong sejak kemarin mohon segera ditangani, pelanggan sudah marah besar",stok,urgent,netral,telepon
+TKT-0994,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,whatsapp
+TKT-0995,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,positif,email
+TKT-0996,"akun saya dipakai orang lain, ada transaksi yang bukan saya mohon segera ditangani, pelanggan sudah marah besar",akun,urgent,negatif,aplikasi
+TKT-0997,pesanan ORD-5164 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,email
+TKT-0998,akun saya terkunci setelah salah password 20 kali,akun,tinggi,negatif,email
+TKT-0999,"pesanan ORD-1424 statusnya sudah terkirim tapi barang belum diterima tolong segera, saya tidak bisa jualan hari ini",pengiriman,urgent,negatif,whatsapp
+TKT-1000,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,email
+TKT-1001,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,whatsapp
+TKT-1002,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,aplikasi
+TKT-1003,"saya Mas Andi, mau ganti email akun ke yang baru",akun,tinggi,negatif,telepon
+TKT-1004,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut ini mendesak, toko saya tidak bisa beroperasi",bug_kasir,urgent,negatif,email
+TKT-1005,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,telepon
+TKT-1006,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,email
+TKT-1007,"stok garam di aplikasi tidak berkurang setelah penjualan kemarin ini mendesak, toko saya tidak bisa beroperasi",stok,urgent,netral,email
+TKT-1008,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,email
+TKT-1009,saya mau batalkan pesanan ORD-1227 karena pengiriman terlalu lama,pengiriman,normal,negatif,whatsapp
+TKT-1010,usulan: tombol cepat untuk barang air mineral yang sering terjual,fitur,rendah,netral,email
+TKT-1011,saldo kasir tidak cocok Rp 150.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,email
+TKT-1012,stok tepung terigu di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,whatsapp
+TKT-1013,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,netral,telepon
+TKT-1014,"minta rincian tagihan bulan ini, total Rp 150.000 terasa lebih besar dari biasanya mohon segera ditangani, pelanggan sudah marah besar",tagihan,urgent,negatif,email
+TKT-1015,"barang pesanan ORD-9061 datang rusak, bagaimana cara komplain ini mendesak, toko saya tidak bisa beroperasi",pengiriman,urgent,negatif,telepon
+TKT-1016,"tolong cek, saya bayar Rp 100.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,aplikasi
+TKT-1017,"stok susu sudah habis, kapan ada pengingat stok menipis",stok,normal,netral,telepon
+TKT-1018,"minta rincian tagihan bulan ini, total Rp 25.000 terasa lebih besar dari biasanya darurat, saya rugi besar kalau tidak cepat selesai",tagihan,urgent,negatif,telepon
+TKT-1019,"bisakah ada mode gelap untuk aplikasi kasir malam hari darurat, saya rugi besar kalau tidak cepat selesai",fitur,urgent,netral,email
+TKT-1020,"stok kecap sudah habis, kapan ada pengingat stok menipis",stok,normal,positif,aplikasi
+TKT-1021,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,whatsapp
+TKT-1022,saya mau batalkan pesanan ORD-2353 karena pengiriman terlalu lama,pengiriman,normal,negatif,email
+TKT-1023,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,positif,telepon
+TKT-1024,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,email
+TKT-1025,saldo kasir tidak cocok Rp 10.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,telepon
+TKT-1026,"invoice ORD-7231 nominalnya Rp 10.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,email
+TKT-1027,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,aplikasi
+TKT-1028,tagihan ORD-7849 kok ada biaya tambahan Rp 150.000 yang tidak saya kenali,tagihan,normal,negatif,whatsapp
+TKT-1029,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 11 kali",bug_kasir,tinggi,negatif,whatsapp
+TKT-1030,"pesanan ORD-6476 statusnya sudah terkirim tapi barang belum diterima tolong segera, saya tidak bisa jualan hari ini",pengiriman,urgent,negatif,email
+TKT-1031,"mohon bantu, stok air mineral saya minus, padahal tidak pernah jual sebanyak itu",stok,normal,netral,whatsapp
+TKT-1032,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,whatsapp
+TKT-1033,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,whatsapp
+TKT-1034,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,whatsapp
+TKT-1035,kurir belum mengambil pesanan ORD-3735 dari kemarin,pengiriman,normal,negatif,email
+TKT-1036,"stok beras habis tapi di aplikasi masih 17, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,whatsapp
+TKT-1037,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus",bug_kasir,tinggi,negatif,whatsapp
+TKT-1038,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,email
+TKT-1039,barang kopi masuk 3 tapi tidak muncul di daftar stok,stok,normal,netral,email
+TKT-1040,"saya mau tambah stok beras sebanyak 19 tapi tidak bisa disimpan mohon segera ditangani, pelanggan sudah marah besar",stok,urgent,netral,aplikasi
+TKT-1041,stok susu di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,positif,whatsapp
+TKT-1042,stok opname susu selisih 2 dengan catatan aplikasi,stok,normal,netral,whatsapp
+TKT-1043,usulan: tombol cepat untuk barang susu yang sering terjual,fitur,rendah,positif,telepon
+TKT-1044,"aplikasi tidak bisa dibuka pagi ini, muncul tulisan error terus ini mendesak, toko saya tidak bisa beroperasi",bug_kasir,urgent,negatif,telepon
+TKT-1045,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,email
+TKT-1046,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,telepon
+TKT-1047,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 25.000 tolong segera, saya tidak bisa jualan hari ini",tagihan,urgent,negatif,whatsapp
+TKT-1048,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,whatsapp
+TKT-1049,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,telepon
+TKT-1050,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,aplikasi
+TKT-1051,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,telepon
+TKT-1052,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 14 kali",bug_kasir,tinggi,negatif,aplikasi
+TKT-1053,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,aplikasi
+TKT-1054,stok rokok di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,email
+TKT-1055,pesanan ORD-3461 sudah dibayar Rp 200.000 tapi belum diproses,pengiriman,normal,negatif,aplikasi
+TKT-1056,stok biskuit di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,email
+TKT-1057,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,positif,telepon
+TKT-1058,saya mau fitur cetak label harga untuk barang minyak goreng,fitur,rendah,netral,telepon
+TKT-1059,saya mau batalkan pesanan ORD-3264 karena pengiriman terlalu lama,pengiriman,normal,negatif,telepon
+TKT-1060,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,email
+TKT-1061,saya usul ada pengingat otomatis kalau stok air mineral menipis,fitur,rendah,netral,email
+TKT-1062,"saya Pak Agus, tagihan langganan bulan ini kok naik jadi Rp 50.000 padahal paket saya yang lama",tagihan,normal,negatif,telepon
+TKT-1063,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,whatsapp
+TKT-1064,usulan: tombol cepat untuk barang beras yang sering terjual,fitur,rendah,netral,whatsapp
+TKT-1065,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,telepon
+TKT-1066,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,telepon
+TKT-1067,bisakah ditambahkan laporan penjualan harian dalam bentuk PDF,fitur,rendah,positif,email
+TKT-1068,"saya Mbak Tini, pembayaran Rp 100.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,telepon
+TKT-1069,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,email
+TKT-1070,pesanan ORD-8821 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,telepon
+TKT-1071,"pesanan ORD-4190 statusnya sudah terkirim tapi barang belum diterima tolong segera, saya tidak bisa jualan hari ini",pengiriman,urgent,negatif,aplikasi
+TKT-1072,"akun cabang saya tidak bisa akses laporan penjualan ini mendesak, toko saya tidak bisa beroperasi",akun,urgent,negatif,whatsapp
+TKT-1073,"stok opname telur selisih 10 dengan catatan aplikasi tolong segera, saya tidak bisa jualan hari ini",stok,urgent,netral,telepon
+TKT-1074,"saya Pak Agus, tagihan langganan bulan ini kok naik jadi Rp 100.000 padahal paket saya yang lama",tagihan,normal,negatif,telepon
+TKT-1075,akun saya terkunci setelah salah password 5 kali,akun,tinggi,negatif,whatsapp
+TKT-1076,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,telepon
+TKT-1077,"kenapa tagihan saya double, sudah bayar Rp 75.000 tapi masih ditagih lagi",tagihan,normal,negatif,aplikasi
+TKT-1078,pesanan ORD-8059 statusnya sudah terkirim tapi barang belum diterima,pengiriman,normal,negatif,telepon
+TKT-1079,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,email
+TKT-1080,stok biskuit tercatat 12 padahal gudang sudah kosong sejak kemarin,stok,normal,netral,whatsapp
+TKT-1081,laporan stok air mineral tidak sesuai dengan yang saya hitung manual,stok,normal,netral,telepon
+TKT-1082,"saya salah input stok teh, bagaimana cara memperbaikinya",stok,normal,netral,telepon
+TKT-1083,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,telepon
+TKT-1084,"stok beras habis tapi di aplikasi masih 6, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,email
+TKT-1085,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,telepon
+TKT-1086,"saya mau ekspor laporan ke Excel, apakah sudah bisa",fitur,rendah,netral,telepon
+TKT-1087,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,telepon
+TKT-1088,tagihan ORD-8699 kok ada biaya tambahan Rp 50.000 yang tidak saya kenali,tagihan,normal,negatif,aplikasi
+TKT-1089,"saya lupa password akun, email reset tidak masuk-masuk",akun,tinggi,negatif,email
+TKT-1090,"saya sudah transfer Rp 100.000 untuk langganan tapi status masih belum aktif tolong segera, saya tidak bisa jualan hari ini",tagihan,urgent,negatif,aplikasi
+TKT-1091,kurir belum mengambil pesanan ORD-9597 dari kemarin,pengiriman,normal,negatif,aplikasi
+TKT-1092,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 7 kali",bug_kasir,tinggi,negatif,telepon
+TKT-1093,saya mau batalkan pesanan ORD-6811 karena pengiriman terlalu lama,pengiriman,normal,negatif,whatsapp
+TKT-1094,"saya tidak bisa tambah karyawan ke akun toko saya darurat, saya rugi besar kalau tidak cepat selesai",akun,urgent,negatif,email
+TKT-1095,"barang pesanan ORD-9531 datang rusak, bagaimana cara komplain",pengiriman,normal,negatif,email
+TKT-1096,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,email
+TKT-1097,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,aplikasi
+TKT-1098,"stok sabun habis tapi di aplikasi masih 16, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,telepon
+TKT-1099,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,email
+TKT-1100,"tolong hapus akun toko lama saya, sudah tidak dipakai",akun,tinggi,negatif,whatsapp
+TKT-1101,"saya Mas Andi, tagihan langganan bulan ini kok naik jadi Rp 25.000 padahal paket saya yang lama darurat, saya rugi besar kalau tidak cepat selesai",tagihan,urgent,negatif,whatsapp
+TKT-1102,saya mau fitur cetak label harga untuk barang telur,fitur,rendah,positif,telepon
+TKT-1103,"minta rincian tagihan bulan ini, total Rp 200.000 terasa lebih besar dari biasanya",tagihan,normal,negatif,aplikasi
+TKT-1104,"barang garam masuk 15 tapi tidak muncul di daftar stok tolong segera, saya tidak bisa jualan hari ini",stok,urgent,positif,aplikasi
+TKT-1105,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,telepon
+TKT-1106,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,telepon
+TKT-1107,"tolong tambahkan fitur diskon khusus pelanggan langganan ini mendesak, toko saya tidak bisa beroperasi",fitur,urgent,netral,telepon
+TKT-1108,"saya mau fitur cetak label harga untuk barang mie instan darurat, saya rugi besar kalau tidak cepat selesai",fitur,urgent,positif,email
+TKT-1109,"invoice ORD-1414 nominalnya Rp 200.000, padahal promo bulan lalu katanya gratis",tagihan,normal,negatif,aplikasi
+TKT-1110,"barcode tidak bisa di-scan, harus ketik manual semua barang",bug_kasir,tinggi,negatif,telepon
+TKT-1111,"stok minyak goreng habis tapi di aplikasi masih 20, jadi saya jual ke pelanggan ternyata kosong",stok,normal,positif,whatsapp
+TKT-1112,"mohon periksa invoice ORD-2520, totalnya Rp 50.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,aplikasi
+TKT-1113,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,whatsapp
+TKT-1114,"struk yang keluar terpotong, hanya setengah saja",bug_kasir,tinggi,negatif,email
+TKT-1115,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,netral,whatsapp
+TKT-1116,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,email
+TKT-1117,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,email
+TKT-1118,barang telur masuk 19 tapi tidak muncul di daftar stok,stok,normal,netral,telepon
+TKT-1119,pesanan ORD-3833 sudah dibayar Rp 100.000 tapi belum diproses,pengiriman,normal,negatif,aplikasi
+TKT-1120,kurir belum mengambil pesanan ORD-4372 dari kemarin,pengiriman,normal,negatif,telepon
+TKT-1121,kurir bilang alamat tidak ditemukan padahal alamat sudah benar,pengiriman,normal,negatif,aplikasi
+TKT-1122,stok mie instan di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,aplikasi
+TKT-1123,"pesanan ORD-8035 sudah 7 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,whatsapp
+TKT-1124,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,whatsapp
+TKT-1125,"bisakah ada mode gelap untuk aplikasi kasir malam hari mohon segera ditangani, pelanggan sudah marah besar",fitur,urgent,netral,email
+TKT-1126,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 200.000",tagihan,normal,negatif,email
+TKT-1127,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 15 kali darurat, saya rugi besar kalau tidak cepat selesai",bug_kasir,urgent,negatif,email
+TKT-1128,"akun cabang saya tidak bisa akses laporan penjualan tolong segera, saya tidak bisa jualan hari ini",akun,urgent,negatif,telepon
+TKT-1129,"saya mau tambah stok beras sebanyak 2 tapi tidak bisa disimpan tolong segera, saya tidak bisa jualan hari ini",stok,urgent,netral,telepon
+TKT-1130,saya mau fitur cetak label harga untuk barang rokok,fitur,rendah,netral,whatsapp
+TKT-1131,"pesanan ORD-2989 salah alamat, tolong diubah sebelum dikirim",pengiriman,normal,negatif,whatsapp
+TKT-1132,saya sudah transfer Rp 50.000 untuk langganan tapi status masih belum aktif,tagihan,normal,negatif,telepon
+TKT-1133,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,whatsapp
+TKT-1134,"stok beras habis tapi di aplikasi masih 10, jadi saya jual ke pelanggan ternyata kosong",stok,normal,netral,telepon
+TKT-1135,saya mau tambah stok santan sebanyak 12 tapi tidak bisa disimpan,stok,normal,netral,telepon
+TKT-1136,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,telepon
+TKT-1137,saldo kasir tidak cocok Rp 25.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,email
+TKT-1138,apakah bisa kasir dipakai offline saat internet mati,fitur,rendah,netral,telepon
+TKT-1139,"mohon cek resi pesanan ORD-4418, tidak bisa dilacak",pengiriman,normal,negatif,aplikasi
+TKT-1140,"saya salah input stok teh, bagaimana cara memperbaikinya",stok,normal,netral,telepon
+TKT-1141,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,aplikasi
+TKT-1142,"akun saya tidak bisa login padahal password sudah benar darurat, saya rugi besar kalau tidak cepat selesai",akun,urgent,negatif,email
+TKT-1143,"stok santan habis tapi di aplikasi masih 5, jadi saya jual ke pelanggan ternyata kosong",stok,normal,positif,telepon
+TKT-1144,"aplikasi kasir tiba-tiba keluar sendiri saat ada pelanggan, transaksi hilang",bug_kasir,tinggi,negatif,whatsapp
+TKT-1145,"saya Pak Dedi, pembayaran Rp 75.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,aplikasi
+TKT-1146,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,email
+TKT-1147,"saya Bu Sari, tagihan langganan bulan ini kok naik jadi Rp 75.000 padahal paket saya yang lama ini mendesak, toko saya tidak bisa beroperasi",tagihan,urgent,negatif,telepon
+TKT-1148,"pengiriman ORD-9112 terlambat 8 hari, pelanggan minta refund",pengiriman,normal,negatif,email
+TKT-1149,barang sabun masuk 7 tapi tidak muncul di daftar stok,stok,normal,netral,telepon
+TKT-1150,saya mau fitur cetak label harga untuk barang tepung terigu,fitur,rendah,netral,telepon
+TKT-1151,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 2 kali",bug_kasir,tinggi,negatif,aplikasi
+TKT-1152,"mohon periksa invoice ORD-8763, totalnya Rp 150.000 tidak sesuai pemakaian saya ini mendesak, toko saya tidak bisa beroperasi",tagihan,urgent,negatif,telepon
+TKT-1153,"saya Bu Sari, tagihan langganan bulan ini kok naik jadi Rp 75.000 padahal paket saya yang lama",tagihan,normal,negatif,email
+TKT-1154,"kenapa tagihan saya double, sudah bayar Rp 500.000 tapi masih ditagih lagi",tagihan,normal,negatif,aplikasi
+TKT-1155,apakah ada rencana fitur loyalty poin untuk pelanggan,fitur,rendah,netral,telepon
+TKT-1156,tagihan ORD-7722 kok ada biaya tambahan Rp 50.000 yang tidak saya kenali,tagihan,normal,negatif,email
+TKT-1157,"saya salah input stok tepung terigu, bagaimana cara memperbaikinya",stok,normal,positif,telepon
+TKT-1158,saya usul ada pengingat otomatis kalau stok santan menipis,fitur,rendah,netral,telepon
+TKT-1159,barang beras masuk 15 tapi tidak muncul di daftar stok,stok,normal,netral,aplikasi
+TKT-1160,stok biskuit di aplikasi tidak berkurang setelah penjualan kemarin,stok,normal,netral,email
+TKT-1161,"saya salah input stok minyak goreng, bagaimana cara memperbaikinya mohon segera ditangani, pelanggan sudah marah besar",stok,urgent,netral,whatsapp
+TKT-1162,"tolong cek, saya bayar Rp 200.000 lewat transfer tapi belum masuk ini mendesak, toko saya tidak bisa beroperasi",tagihan,urgent,negatif,aplikasi
+TKT-1163,stok teh tercatat 6 padahal gudang sudah kosong sejak kemarin,stok,normal,positif,whatsapp
+TKT-1164,stok opname biskuit selisih 14 dengan catatan aplikasi,stok,normal,netral,whatsapp
+TKT-1165,barang sabun masuk 12 tapi tidak muncul di daftar stok,stok,normal,positif,email
+TKT-1166,saya mau tambah stok telur sebanyak 4 tapi tidak bisa disimpan,stok,normal,netral,telepon
+TKT-1167,"tolong ganti nomor HP akun saya, nomor lama sudah tidak aktif",akun,tinggi,negatif,aplikasi
+TKT-1168,akun cabang saya tidak bisa akses laporan penjualan,akun,tinggi,negatif,telepon
+TKT-1169,"kenapa langganan saya diperpanjang otomatis, saya tidak setuju dengan biaya Rp 25.000",tagihan,normal,negatif,aplikasi
+TKT-1170,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,whatsapp
+TKT-1171,pesanan ORD-1896 sudah dibayar Rp 25.000 tapi belum diproses,pengiriman,normal,negatif,whatsapp
+TKT-1172,laporan stok sabun tidak sesuai dengan yang saya hitung manual,stok,normal,netral,whatsapp
+TKT-1173,apakah bisa kasir dipakai offline saat internet mati,fitur,rendah,netral,email
+TKT-1174,"barang gula masuk 5 tapi tidak muncul di daftar stok ini mendesak, toko saya tidak bisa beroperasi",stok,urgent,netral,whatsapp
+TKT-1175,akun saya tidak bisa login padahal password sudah benar,akun,tinggi,negatif,telepon
+TKT-1176,"pesanan ORD-8925 sudah 7 hari belum sampai, pelanggan sudah menunggu",pengiriman,normal,negatif,aplikasi
+TKT-1177,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,email
+TKT-1178,"harga barang di kasir beda dengan harga di rak, pelanggan protes",bug_kasir,tinggi,negatif,whatsapp
+TKT-1179,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,telepon
+TKT-1180,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 2 kali",bug_kasir,tinggi,negatif,whatsapp
+TKT-1181,tolong tambahkan notifikasi WhatsApp saat ada pesanan masuk,fitur,rendah,netral,whatsapp
+TKT-1182,"layar kasir nge-freeze waktu buka tutup shift, tidak bisa lanjut",bug_kasir,tinggi,negatif,email
+TKT-1183,tolong tambahkan fitur diskon khusus pelanggan langganan,fitur,rendah,netral,telepon
+TKT-1184,"tolong cek, saya bayar Rp 50.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,aplikasi
+TKT-1185,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,email
+TKT-1186,saldo kasir tidak cocok Rp 500.000 setelah tutup toko semalam,bug_kasir,tinggi,negatif,email
+TKT-1187,"mohon periksa invoice ORD-2054, totalnya Rp 200.000 tidak sesuai pemakaian saya",tagihan,normal,negatif,whatsapp
+TKT-1188,"kenapa tagihan saya double, sudah bayar Rp 10.000 tapi masih ditagih lagi darurat, saya rugi besar kalau tidak cepat selesai",tagihan,urgent,negatif,telepon
+TKT-1189,"transaksi gagal tersimpan, padahal uang sudah diterima dari pelanggan",bug_kasir,tinggi,negatif,aplikasi
+TKT-1190,"barcode tidak bisa di-scan, harus ketik manual semua barang tolong segera, saya tidak bisa jualan hari ini",bug_kasir,urgent,negatif,whatsapp
+TKT-1191,"printer struk tidak keluar setelah transaksi, padahal sudah cetak ulang 20 kali",bug_kasir,tinggi,negatif,whatsapp
+TKT-1192,saya mau tambah stok biskuit sebanyak 20 tapi tidak bisa disimpan,stok,normal,netral,aplikasi
+TKT-1193,"akun saya dipakai orang lain, ada transaksi yang bukan saya",akun,tinggi,negatif,whatsapp
+TKT-1194,"harga barang di kasir beda dengan harga di rak, pelanggan protes mohon segera ditangani, pelanggan sudah marah besar",bug_kasir,urgent,negatif,whatsapp
+TKT-1195,"kasir error saat hitung kembalian, pelanggan komplain",bug_kasir,tinggi,negatif,whatsapp
+TKT-1196,saya tidak bisa tambah karyawan ke akun toko saya,akun,tinggi,negatif,whatsapp
+TKT-1197,"verifikasi akun saya gagal terus, KTP sudah di-upload",akun,tinggi,negatif,aplikasi
+TKT-1198,"mohon periksa invoice ORD-4860, totalnya Rp 10.000 tidak sesuai pemakaian saya tolong segera, saya tidak bisa jualan hari ini",tagihan,urgent,negatif,aplikasi
+TKT-1199,"saya Mas Andi, pembayaran Rp 500.000 sudah berhasil tapi akun masih terkunci",tagihan,normal,negatif,whatsapp
+TKT-1200,"tolong cek, saya bayar Rp 150.000 lewat transfer tapi belum masuk",tagihan,normal,negatif,email
